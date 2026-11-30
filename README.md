@@ -197,6 +197,8 @@ Real companies using x402 in production with proven scale and transaction volume
 - 2-second settlement - Average production payment finality
 - 10,000%+ growth - Year-over-year transaction volume increase
 
+- [domainscan-x402](https://yuhanbae.github.io/domainscan-x402/) - Pay-per-call passive intelligence for AI agents: RDAP/WHOIS/DNS/TLS domain exposure ($0.01-$0.10) plus SEC EDGAR insider activity parsed from the filing XML (Form 4/3, $0.10, live source link per row). USDC on Base via x402 v2 over the keyless PayAI facilitator, Bazaar discovery on every 402, free live preview inside every payment-required body. Priced from the 2026-11-29 bazaar census (33,348 settled resources / $115,796.73). ([GitHub](https://github.com/yuhanbae/domainscan-x402) | [Discovery page](https://telegra.ph/Domain-intelligence--SEC-insider-data-pay-per-call-for-AI-agents-USDCx402-11-29))
+
 ### Multi-Chain Production Support
 
 | Chain         | Status      | Facilitators               | Settlement      | Production Examples       |
