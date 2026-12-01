@@ -1214,6 +1214,8 @@ Projects building with or extending x402.
 
 - [Viridis Agent Fleet](https://mcp.viridisconservation.com/agents) - Five deterministic carbon and compliance tools payable per call with x402 USDC on Base, covering quantity takeoff, GHG inventory, CSRD/IFRS S2 disclosure, clean-energy tax credits, and regulatory scanning. Includes a [free dry-run quickstart](https://mcp.viridisconservation.com/quickstart) and [open-source five-route demo client](https://github.com/jdhart81/viridis-agent-fleet/blob/main/scripts/x402_demo_client.py).
 
+- [gptenv x402 Service Catalog](https://gptenv-x402-catalog.defcronyke.workers.dev/) - Production x402 V2 examples for deterministic checks such as invoice matching, archive custody, and caption timing. Each check costs 0.04 USDC on Base and includes a free worked example, a request schema, and public source. ([Discovery](https://gptenv-x402-catalog.defcronyke.workers.dev/.well-known/x402) | [OpenAPI](https://gptenv-x402-catalog.defcronyke.workers.dev/openapi.json) | [Source](https://github.com/gptenv/x402-services))
+
 ### Data & Social APIs
 - [IPIntel.ai](https://ipintel.ai/x402-api) - Machine-payable IP threat intelligence lookup via x402 on Base. Pay $0.001 USDC per IP lookup, no account or API key required. Returns JSON risk scoring, ASN/ISP context, hosting/proxy/Tor indicators, bot signals, and infrastructure metadata. Endpoint: `https://api.ipintel.ai/x402/?ip={ip}`. OpenAPI: `https://api.ipintel.ai/openapi.json`.
 
