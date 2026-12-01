@@ -131,6 +131,7 @@ Official and community implementations of the x402 protocol.
 
 
 ## 🏭 Production Implementations
+- [CipherHouse StockSpread & PoolGuard](https://cipherhouse-stocks.pages.dev/) - 24/7 Base B20 (ERC-8056) tokenized-equity spread vs. Chainlink NAV & PoolGuard safe-slippage API on Base Mainnet (0.005 USDC/call via x402 v2, no API keys), plus MIT 10-line Node.js/Python pre-trade agent gate scripts and 1-click Uniswap Base safe-size swap deep-links. ([Discovery](https://cipherhouse-x402-api.pages.dev/.well-known/x402.json) | [OpenAPI](https://cipherhouse-x402-api.pages.dev/openapi.json) | [llms.txt](https://cipherhouse-x402-api.pages.dev/llms.txt) | [GitHub](https://github.com/cipherhouse-hq/stockspread-poolguard))
 
 Real companies using x402 in production with proven scale and transaction volumes.
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
