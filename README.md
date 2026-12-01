@@ -19,6 +19,7 @@
 - [🎨 Use Cases & Patterns](#-use-cases--patterns)
 - [🤖 AI Agent Integration](#-ai-agent-integration)
 - [Octodamus](https://api.octodamus.com) — AI market-intelligence API for agents. 33 pay-per-call x402 endpoints on Base ($0.01–$0.02, USDC, no keys): cross-venue derivatives facts, prediction-market odds, congressional trades, macro reference numbers, and a tokenized-equity suite (24/7 fair value, on-chain basis, and Arcus perp facts for Robinhood Chain). Ed25519-signed responses, MCP server, all endpoints cataloged in the CDP x402 Bazaar. ([llms.txt](https://octodamus.com/llms.txt)) ([Discovery](https://api.octodamus.com/.well-known/x402.json)) ([MCP](https://smithery.ai/server/octodamusai/market-intelligence))
+- [Vedetta](https://vedetta.dethboy.com) — Dual-rail pay-per-call market intelligence for AI agents (crypto/stocks/macro) via x402 USDC on Base and Solana. Cached from $0.01, live desk $0.05; OpenAPI, llms.txt, MCP (`vedetta-mcp`). Descriptive market analysis only — not financial advice. ([llms.txt](https://vedetta.dethboy.com/llms.txt)) ([Discovery](https://vedetta.dethboy.com/.well-known/x402.json)) ([MCP](https://github.com/lacryptorina/vedetta-mcp))
 - [🔨 Tools & Utilities](#-tools--utilities)
 - [🧪 Testing & Development](#-testing--development)
 - [📚 Tutorials & Learning Resources](#-tutorials--learning-resources)
@@ -696,6 +697,8 @@ Real-world use cases and implementation patterns. The x402 protocol has seen **1
 - Dynamic Pricing Strategy - SIWE authentication with conditional pricing.
 
 ## 🤖 AI Agent Integration
+
+- [Vedetta](https://vedetta.dethboy.com) — Dual-rail pay-per-call market intelligence for AI agents (crypto, stocks, macro, prediction, social/narrative) over x402 USDC on Base (`/v1/*`) and Solana (`/sol/v1/*`). Cached routes from $0.01; live desk $0.05; no API key. OpenAPI, `llms.txt`, CDP Bazaar-indexed, MCP via `npx -y vedetta-mcp@2.0.10`. Descriptive market analysis only — not financial advice. ([llms.txt](https://vedetta.dethboy.com/llms.txt)) ([Discovery](https://vedetta.dethboy.com/.well-known/x402.json)) ([OpenAPI](https://vedetta.dethboy.com/openapi.json)) ([MCP](https://github.com/lacryptorina/vedetta-mcp)) ([Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.dethboy/vedetta))
 - [σ-gate Coherence Scorer](https://sigmagate.ambitiousdesert-2c4075a0.northeurope.azurecontainerapps.io) — x402-payable endpoint that scores LLM output for coherence/hallucination. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC; non-custodial (pays straight to a Solana wallet).
 - [σ-gate Coherence Scorer](https://swagletz-sigmagate.hf.space) — x402-payable LLM-output coherence/hallucination score. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC. Deterministic, ~85µs.
 
