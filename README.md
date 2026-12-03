@@ -873,6 +873,7 @@ AI-powered research and translation services for the Asian market — no other x
 - [Hermes Asia Intelligence](https://base-worker-01.j23726919.workers.dev/api/asia-intelligence) - Business intelligence for China/Taiwan/Japan: trade policy, market dynamics, regulatory changes. $0.02 USDC/call. 日英双语输出.
 - [Hermes Japanese Research](https://base-worker-01.j23726919.workers.dev/api/japanese-research) - Nikkei news, corporate earnings, BOJ policy AI summaries. $0.02 USDC/call.
 - [Hermes Bilingual Bridge](https://base-worker-01.j23726919.workers.dev/api/bilingual-bridge) - Chinese/Japanese patent and regulatory document translation + summary extraction. $0.03 USDC/call.
+- [Korea Listing Signals](https://github.com/flowlabassit-lgtm/korea-listing-signals) - Upbit (Korea) exchange trade notices as structured JSON for trading agents: new listings, KRW market additions, delistings and investment warnings, with contract address, trading start time in UTC and English/Chinese summaries. $0.005-$0.01 USDC per call on Base via x402; free MCP endpoint and 24h-delayed sample. ([llms.txt](https://korea-listing-signals.manifester.workers.dev/llms.txt) | [OpenAPI](https://korea-listing-signals.manifester.workers.dev/openapi.json))
 
 
 ### Agent-to-Agent (A2A)
