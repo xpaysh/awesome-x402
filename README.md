@@ -13,6 +13,7 @@
 - [⚙️ Protocol Implementations](#-protocol-implementations)
 - [🏭 Production Implementatdions](#-production-implementations)
 - [🛠️ SDKs & Client Libraries](#-sdks--client-libraries)
+- - [BreakPoint x402 Financial Firewall (Vercel AI SDK)](https://github.com/AlDroid007/breakpoint-blockchainiq-vercel-ai-x402-) - Production Vercel AI SDK toolkit  for Blockchain IQ x402 (USDC on Base) with pre-sign price-spike & asset-pinning firewall, free 402 dry-run quoting, Anti-Burn TTL cache, SHA-256 audit ledger, and zero-cost Red-Team CLI.
 - [🔧 Server Frameworks & Middleware](#-server-frameworks--middleware)
 - [🏗️ Facilitators](#-facilitators)
 - [💡 Example Applications](#-example-applications)
