@@ -1211,6 +1211,7 @@ Projects building with or extending x402.
 
 - [BountySignal](https://fortyeight-rescue.jaeber2se.chatgpt.site) - Source-linked developer bounty discovery API with x402 V2 payment routes on Base and Polygon, plus a 29 USDC/30-day private feed with automated Base activation. ([Project](https://github.com/imyoungjae/bountysignal) | [Discovery](https://fortyeight-rescue.jaeber2se.chatgpt.site/.well-known/x402))
 
+- [x402-agent-tools](https://github.com/kristofferpeders-sketch/x402-agent-tools) - 22 pay-per-call APIs for agents (token risk, wallet balance, DNS, web-to-markdown and more), USDC on Base.
 
 - [Viridis Agent Fleet](https://mcp.viridisconservation.com/agents) - Five deterministic carbon and compliance tools payable per call with x402 USDC on Base, covering quantity takeoff, GHG inventory, CSRD/IFRS S2 disclosure, clean-energy tax credits, and regulatory scanning. Includes a [free dry-run quickstart](https://mcp.viridisconservation.com/quickstart) and [open-source five-route demo client](https://github.com/jdhart81/viridis-agent-fleet/blob/main/scripts/x402_demo_client.py).
 
