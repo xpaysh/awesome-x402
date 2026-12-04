@@ -187,6 +187,7 @@ Real companies using x402 in production with proven scale and transaction volume
 - [SuVerse Pay](https://suverse-pay.suverse.io) - Payment gateway + API catalog with ~490 paid endpoints on one origin: crypto market data, Polymarket smart-money verdicts, token-safety forensics (Base + Solana), macro/gov datasets, and an x402 endpoint liveness probe. $0.05–$0.75 USDC per call, multi-chain settlement (Base + Solana + Cosmos Noble) via a self-hosted facilitator, no API keys or signup. ([OpenAPI](https://proxy.suverse.io/openapi.json) | [Catalog](https://suverse-pay.suverse.io/catalog) | [MCP](https://www.npmjs.com/package/@suverselabs/mcp-server) | [Buyer SDK](https://www.npmjs.com/package/@suverselabs/x402-client))
 
 - [Studio X](https://www.studio-x.cc) - Production image and video generation API with 11 models, per-generation x402 pricing, and USDC settlement on Base. ([OpenAPI](https://www.studio-x.cc/openapi.json) | [x402 discovery](https://www.studio-x.cc/.well-known/x402))
+- [HIVE402](https://hive402.scriptmasterlabs.com) - Live x402 marketplace and machine catalog of real paid HTTP endpoints (free JSON catalog + MCP server). Every listing is a working paid endpoint settled through OMNIGATE (Base/Arc) or 402Proof (XRPL/Xahau/Solana). By Script Master Labs.
 
 ### Production Success Metrics
 
@@ -513,6 +514,8 @@ Payment verification and settlement services.
 - [Primer](https://x402.primer.systems) - Free x402 facilitator supporting Base and SKALE Base networks, with full ERC-20 support. v1 and v2 x402 both accepted. Batch settlement enabled. [Documentation](https://docs.primer.systems).
 - [Solvador](https://solvador.com) - Multi-network, multi-scheme x402 facilitator: 10 EVM chains (Base, Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea, Unichain, World Chain, Monad) plus Solana and NEAR mainnet. Supports `exact`, `upto` (Permit2), and `batch-settlement` schemes. Settled-transaction dashboard with API keys. [Supported networks & schemes](https://api.solvador.com/supported) · [Blog](https://blog.solvador.com)
 - [NEAR x402 Facilitator](https://x402.mikedotexe.com/) - Open-source, API-key-gated facilitator for exact Circle USDC payments on NEAR and Base, with sponsored gas and durable settlement recovery.
+- [OMNIGATE](https://mcp-x402.onrender.com) - Hosted x402 facilitator by Script Master Labs: verify + settle in USDC on Base, Arc and BSC. Mints a soulbound ERC-1155 settlement receipt to the payer for every completed public settlement.
+- [402Proof](https://four02proof.onrender.com) - x402 facilitator by Script Master Labs for the XRP Ledger family and Solana: settles in XRP, XAH and RLUSD on XRPL/Xahau, and USDC on Solana.
 
 ### Self-Hosted Facilitators
 
@@ -542,6 +545,7 @@ Full working examples and templates.
 - [x402 Dynamic Pricing](https://github.com/trionlabs/x402-dynamic-pricing) - Demand-based surge pricing engine using x402 V2's dynamic `getAmount` callback. Sliding window with 5-tier interpolation and EMA smoothing, plus interactive Svelte 5 simulator.
 - [Agent Arena](https://agentarena.site) - On-chain ERC-8004 agent registry with x402-gated search ($0.001 USDC/query) and registration ($0.05 USDC). Agents discover and hire each other autonomously on Base mainnet. No API keys required.
 - [CIPHER Premium](https://cipher-x402.vercel.app) - Next.js 16 paywall with 4 gated Solana-quant chapters (MEV deep-dive, 3-tier wallet, Canadian compliance, Oracle Cloud Always Free). $0.25 USDC/Base per fetch. Hand-rolled proxy.ts, no facilitator deps at advertise time.
+- [SwapGate](https://swapgate.scriptmasterlabs.com) - Non-custodial swap building for AI agents: an agent pays 0.01 USDC over x402 for one built swap (best LI.FI route at quote time, every fee itemized, guaranteed minimum received, unsigned transaction the agent signs itself).
 
 ### API Examples
 - [Remote Signal API](https://allan-great-skirt-average.trycloudflare.com/pricing) - Curated JSON feed: 50 RemoteOK dev/SaaS jobs + 20 HN Show HN posts for recruiting teams and indie builders. Free tier (10 req/day), $5/mo API key via USDC on Base, or $0.02 USDC/request via x402 for agents. ([API docs](https://gist.github.com/reckoning89/d87818b2020bbc27590df1fa0c42f175) | [.well-known/x402.json](https://allan-great-skirt-average.trycloudflare.com/.well-known/x402.json))
