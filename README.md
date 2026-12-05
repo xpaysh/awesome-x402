@@ -106,6 +106,7 @@ Official and community implementations of the x402 protocol.
 
 - [x402-express](https://github.com/coinbase/x402/tree/main/examples/typescript/servers/express) - Express.js middleware example.
 - [hive-rosetta](https://www.npmjs.com/package/hive-rosetta) ⭐ **Community** - Open EIP-3009 `transferWithAuthorization` signer. Zero ethers/web3 dependency, primitives-only EIP-712. Returns wire shape `{scheme: 'exact', network: 'eip155:8453', payload: {authorization, signature}}`. Same package name on PyPI. ([GitHub](https://github.com/srotzin/hive-rosetta))
+- [paywall402-core](https://github.com/oppo2357/paywall402-core) ⭐ **Community** - Zero-dependency TypeScript x402 V2 (CAIP-2) header codec, canonical resource verifier, atomic EIP-3009 nonce lock, and AI agent `BudgetGuard`. MIT licensed. ([Interactive Studio](https://oppo2357.github.io/neon-forge-arcade/paywall402/?ref=awesome-x402))
 
 ### Python
 
