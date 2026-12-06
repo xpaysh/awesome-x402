@@ -106,6 +106,7 @@ Official and community implementations of the x402 protocol.
 
 - [x402-express](https://github.com/coinbase/x402/tree/main/examples/typescript/servers/express) - Express.js middleware example.
 - [hive-rosetta](https://www.npmjs.com/package/hive-rosetta) ⭐ **Community** - Open EIP-3009 `transferWithAuthorization` signer. Zero ethers/web3 dependency, primitives-only EIP-712. Returns wire shape `{scheme: 'exact', network: 'eip155:8453', payload: {authorization, signature}}`. Same package name on PyPI. ([GitHub](https://github.com/srotzin/hive-rosetta))
+- [Nexus Protocol](https://github.com/xity4uu-a11y/nexus-protocol) ⭐ **Community** - Open-core HTTP 402 / x402 micro-clearing SDKs (TypeScript & Python, zero mandatory runtime dependencies) with Ed25519 signed vouchers, anti-replay nonces, AegisGate hard spend caps (`max_cost_usd`), and an interactive browser WebCrypto sandbox. MIT licensed. ([Website](https://xity4uu-a11y.github.io/nexus-protocol/)) ([Sandbox](https://xity4uu-a11y.github.io/nexus-protocol/sandbox.html)) ([llms.txt](https://xity4uu-a11y.github.io/nexus-protocol/llms.txt))
 
 ### Python
 
