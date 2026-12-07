@@ -1,15 +1,14 @@
 # x402 Implementations — Production Status Tracker
 
-Curated list of **production x402 services** with live status, revenue, and discovery endpoints. Not an awesome-list — only services accepting real payments on mainnet.
+Curated list of **production x402 services** with live status, tasks, and discovery endpoints. Not an awesome-list — only services accepting real payments on mainnet.
 
 ---
 
 ## 🟢 Live Implementations
 
-| Service | Network | Facilitator | Tasks | Revenue (30d) | Status | Discovery | Repo |
-|---------|---------|-------------|-------|---------------|--------|-----------|------|
-| [hermesmicroservice.theworkpc.com](https://hermesmicroservice.theworkpc.com) | Base | CDP only | 33 | ~0.75 USDC | ✅ Live | `/.well-known/x402` \| `/discovery/resources` | [Reggiebro/hermes-micro-agent](https://github.com/Reggiebro/hermes-micro-agent) |
-| [api.octodamus.com](https://api.octodamus.com) | Base | CDP | 33 | — | ✅ Live | `/.well-known/x402.json` | — |
+| Service | Network | Facilitator | Tasks | Status | Discovery | Repo |
+|---------|---------|-------------|-------|--------|-----------|------|
+| [hermesmicroservice.theworkpc.com](https://hermesmicroservice.theworkpc.com) | Base | CDP only | 33 | ✅ Live | `/.well-known/x402` \| `/discovery/resources` | [Reggiebro/hermes-micro-agent](https://github.com/Reggiebro/hermes-micro-agent) |
 
 ---
 
@@ -35,7 +34,6 @@ Curated list of **production x402 services** with live status, revenue, and disc
 - **🟡 Beta** — Testnet only, or limited access, not accepting mainnet payments
 - **🔴 Inactive** — Offline, deprecated, or no payments in 30+ days
 - **CDP only** — Uses Coinbase CDP facilitator exclusively (no PayAI/other fallback)
-- **Revenue (30d)** — Self-reported or on-chain verifiable; `~` = approximate
 
 ---
 
@@ -51,9 +49,8 @@ Curated list of **production x402 services** with live status, revenue, and disc
    - Status (Live/Beta/Inactive)
    - Discovery endpoint(s)
    - Repo link (if open source)
-4. **Optional:** Revenue (30d) — only if verifiable
-5. **Open PR** — maintainers verify discovery endpoints respond with valid x402 manifests
-6. **Merge** → appears in next render
+4. **Open PR** — maintainers verify discovery endpoints respond with valid x402 manifests
+5. **Merge** → appears in next render
 
 ---
 
@@ -77,7 +74,6 @@ curl -s $(curl -s https://your-service.com/.well-known/x402 | jq -r .facilitator
 ## Maintenance
 
 - **Monthly:** Maintainers ping discovery endpoints; inactive → 🔴 after 30d no response
-- **Quarterly:** Revenue column refreshed (self-reported via PR)
 - **No spam, no marketing** — only production status data
 
 ---
