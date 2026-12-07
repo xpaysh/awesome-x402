@@ -943,6 +943,7 @@ Development tools and utilities for x402.
 ## 🧪 Testing & Development
 
 Tools and resources for testing x402 implementations
+- [BTC Quantum Watch & Whale Radar](https://radar.152-175-242-52.sslip.io) - Real-time Bitcoin quantum-vulnerability (P2PK / reused pubkeys / Taproot vs SegWit) audit and whale movement intelligence API with x402 v2 Solana USDC micropayments ($0.01-$0.05/call) and a Remote MCP server. ([GitHub](https://github.com/ekkopinkman/btc-quantum-watch)) ([x402 Manifest](https://radar.152-175-242-52.sslip.io/.well-known/x402))
 
 ### Testnets
 
