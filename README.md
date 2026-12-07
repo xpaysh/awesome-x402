@@ -890,6 +890,8 @@ AI-powered research and translation services for the Asian market — no other x
 ### Multi-Agent Orchestration
 
 - [SwarmX (swarms-x402)](https://github.com/SolTwizzy/swarms-x402) - Multi-agent AI orchestration platform with native x402 micropayments on Solana. 49 endpoints, 39 MCP tools, dual LLM (Gemini + OpenAI), knowledge/RAG with pgvector. ElizaOS v2 plugin. $0.001–$5/call USDC. ([npm](https://www.npmjs.com/package/swarms-x402)) ([Live](https://swarmx.io))
+- [NeonForge Alpha Terminal](https://neonforge-x402-node.onrender.com) - Triple-protocol Solana & Polymarket CLOB agent hub (x402 v2, Streamable HTTP MCP at /mcp, Google A2A v1.0) with 12 pay-per-call endpoints ($0.001-$0.015 USDC on Base eip155:8453 & Solana via PayAI), live Alpha Terminal UI, and Telegram Signal Channel. ([llms.txt](https://neonforge-x402-node.onrender.com/llms.txt)) ([OpenAPI](https://neonforge-x402-node.onrender.com/openapi.json)) ([A2A](https://neonforge-x402-node.onrender.com/.well-known/agent.json)) ([Telegram](https://t.me/neonforge_alpha_live)) ([GitHub](https://github.com/linhkinh4-hub/neonforge-x402-node))
+
 
 
 ### Autonomous Agents
