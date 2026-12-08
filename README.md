@@ -696,6 +696,7 @@ Real-world use cases and implementation patterns. The x402 protocol has seen **1
 - Dynamic Pricing Strategy - SIWE authentication with conditional pricing.
 
 ## 🤖 AI Agent Integration
+- [Sensum (Xiaogan)](https://sensumai.org) — Reality verification, market GDI dynamics & Polymarket Combo correlation auditing API for AI agents. 6 pay-per-call x402 v2 endpoints on Base Mainnet USDC ($0.002–$0.03, no API keys): high-frequency Polymarket sentinel pulse ($0.002), deep single-market & 2–5 leg Combo Gaussian-copula correlation auditor ($0.02), narrative-vs-tape shock verification ($0.01), L0/L1/L2 breaking rumor provenance ($0.02), zero-lookahead SEC EDGAR XBRL ($0.02), and pre-trade crowding risk gate ($0.03). ([x402scan](https://www.x402scan.com/server/0f55c4f6-173c-4ecd-a913-e46adb2895c8)) ([OpenAPI](https://sensumai.org/openapi.json)) ([MCP](https://sensumai.org/mcp)) ([Polymarket Radar](https://github.com/unitxfi/sensum-polymarket-radar))
 - [σ-gate Coherence Scorer](https://sigmagate.ambitiousdesert-2c4075a0.northeurope.azurecontainerapps.io) — x402-payable endpoint that scores LLM output for coherence/hallucination. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC; non-custodial (pays straight to a Solana wallet).
 - [σ-gate Coherence Scorer](https://swagletz-sigmagate.hf.space) — x402-payable LLM-output coherence/hallucination score. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC. Deterministic, ~85µs.
 
