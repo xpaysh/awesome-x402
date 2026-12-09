@@ -727,6 +727,8 @@ Enable AI agents to make autonomous payments.
 
 ### Agent Verification & Security
 
+- [OLEG x402 Tools (x402.fored.id)](https://x402.fored.id) - 250+ pay-per-call Base USDC x402 verification, security & developer audit APIs (DNS/TLS, HTTP headers, CSP, CORS, OpenAPI, Solidity, EVM/Solana, MCP auditing) with Streamable HTTP MCP server (`https://x402.fored.id/mcp`) and free `/api/sample/*` previews.
+
 - [Faro](https://farofinance.app) - Advisory verify-before-pay: check resource URLs and `payTo` addresses before the first x402 retry. Structured allow/warn/block verdicts via REST + MCP — fills the gap between facilitator settlement safety and counterparty legitimacy.
 - [sipi.bot](https://sipi.bot) - Pre-spend firewall for autonomous AI agents. One call before a payment returns APPROVED, BLOCKED, or FLAGGED, enforcing per-transaction caps, daily totals, velocity limits (runaway-loop protection), merchant allow/block, category rules, and time windows, plus a human-in-the-loop approval queue and a tamper-evident audit log. Rail-agnostic — governs x402, AP2, and AgentKit payments. MCP + HTTP + CLI, open-source core (MIT), free to self-host. ([GitHub](https://github.com/kindrat86/sipi-bot))
 - [agentmail](https://sanctionsai.dev) - OFAC sanctions screening, transaction risk scoring, and Know-Your-Agent verification before an agent pays. Screens a counterparty wallet, name, or country against the OFAC SDN list (782 crypto wallets, 19,086 SDN entries, 16 embargoed jurisdictions) and returns an allow/review/decline decision. Compatible with x402, AP2, and AgentKit. Free tier, no API key. MCP + HTTP + CLI, MIT. ([GitHub](https://github.com/kindrat86/agentmail)) ([Agent Card](https://sanctionsai.dev/.well-known/agent-card.json))
