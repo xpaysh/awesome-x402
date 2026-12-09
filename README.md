@@ -407,6 +407,8 @@ Major tech companies leveraging x402 in production include **Coinbase** (Native 
 - [b0xM4](https://b0xm4-solana-pulse.mulberry-boar.workers.dev) - **Meridian-powered Solana DLMM screener.** Real-time TVL, volume, organic score, smart wallet tracking, token safety, fee/TVL yield ranking. 5 endpoints, $0.0001–0.0005 USDC/call. Payout 7P7w3M9yQs5P... on Solana.
 - [agentfeeds.jp](https://api.agentfeeds.jp) - Japan regulatory, sanctions & DEX market data for AI agents. 27 paid endpoints ($0.001-$0.05) covering FSA/e-Gov regulatory events, MOF/OFAC sanctions screening, and Base DEX spread/peg statistics. REST + MCP.
 
+- [CentQuery](https://centquery.dev) - Pay-per-query datasets and non-custodial data marketplace for developers and AI agents on Base mainnet via x402 v2 (*Cheaper than tokens.*). Curated immutable releases ($0.01–$0.02 USDC: World Bank GDP, U.S. Treasury yield curves, Eurostat olive & NASA POWER climate panels) plus a self-service marketplace with immutable 95/5 on-chain Splits (from $0.05 USDC). No API keys, no subscriptions; includes a Base Sepolia sandbox, EIP-191 buyer recovery, Bazaar discovery, OpenAPI 3.1, and stdio MCP servers. ([Marketplace](https://marketplace.centquery.dev) | [OpenAPI](https://centquery.dev/openapi.json) | [llms.txt](https://centquery.dev/llms.txt) | [MCP](https://centquery.dev/examples/centquery-mcp.mjs) | [GitHub](https://github.com/CentQuery))
+
 ## 🛠️ SDKs & Client Libraries
 
 Client libraries for making x402 payments.
