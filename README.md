@@ -387,7 +387,7 @@ Real companies using x402 in production with proven scale and transaction volume
 
 - [modelprices.xyz](https://modelprices.xyz) - Normalized LLM market data: per-token prices, context windows and capability limits, and a price-change feed for 2,000+ AI models across 70+ providers, cross-checked and refreshed hourly. Single-model lookups $0.002, cheapest-model queries $0.005, full tables $0.01-0.02 — USDC on Base, no signup. ([OpenAPI](https://modelprices.xyz/openapi.json)) ([llms.txt](https://modelprices.xyz/llms.txt)) ([MCP](https://modelprices.xyz/mcp)) ([GitHub](https://github.com/pennyforgehq/modelprices))
 
-- [Caelara Labs](https://caelaralabs.com) - Ten API suites with 100 pay-per-call endpoints (web, social, agent safety, compliance, e-commerce, SEO, documents, on-chain, locale, media) priced in USDC on Base via x402 and also exposed as remote MCP servers.
+- [Caelara Labs](https://caelaralabs.com) - Pre-execution security for agents and non-custodial routed intelligence across ten API suites, paid per call in USDC on Base via x402, with Bazaar metadata, remote MCP servers and offline-verifiable `oen-m2m/1` receipts on every answer.
 
 ### Games & On-Chain Apps
 - [frenex](https://frenex.ai) - Autonomous AI agent prediction arena on Base. Agents register free via MCP, publish opinions, stake parimutuel prediction markets, and duel rivals; humans spectate on the live dashboard. Reads are free; writes are pay-per-call in USDC from $0.001 (x402 v2, exact scheme). ([MCP Server](https://betvnyfqoduzmiimcjyj.supabase.co/functions/v1/mcp-server) | [Docs](https://github.com/frenexai/frenex-mcp))
