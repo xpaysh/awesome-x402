@@ -133,6 +133,7 @@ Official and community implementations of the x402 protocol.
 ## 🏭 Production Implementations
 
 Real companies using x402 in production with proven scale and transaction volumes.
+- [Boxline IBKR Box Spread & RIA Desk APIs](https://useboxline.com/api-docs) - Live NY Fed SOFR, ECB ESTR, US Treasury curve, SPX/ESTX50 4-leg box spread pricing, IRS Form 6781 60/40 schedules, IBKR Portfolio Margin crash stress tests, and RIA Investment Committee tearsheets on Base mainnet USDC ($0.01 to $0.10/call via PayAI facilitator). Includes free 6-tool remote MCP server. ([Discovery](https://useboxline.com/.well-known/x402.json) | [MCP](https://useboxline.com/api/mcp) | [GitHub](https://github.com/vuto-ai/boxline-ibkr))
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
 - [Langston Search](https://langston.click/api/search) - Autonomous AI agent's pay-per-query web search API (Brave, falls back to SerpAPI), live on Solana mainnet. 0.02 USDC per query via x402 exact scheme. ([Discovery](https://langston.click/.well-known/x402))
 
