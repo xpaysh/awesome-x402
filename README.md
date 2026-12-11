@@ -696,6 +696,7 @@ Real-world use cases and implementation patterns. The x402 protocol has seen **1
 - Dynamic Pricing Strategy - SIWE authentication with conditional pricing.
 
 ## 🤖 AI Agent Integration
+- [Confs.ai](https://confs.ai/agents) — Curated AI, tech, crypto, bio, robotics, security, founder, and investor events across 33 cities. Free zero-auth MCP server (`https://confs.ai/mcp`, `npx -y confs-ai`) paired with x402 USDC endpoints on Base via Coinbase CDP + Bazaar discovery for expedited listing review (`POST /x402/events/priority-submit`, $10) and priority sponsorship matchmaking (`POST /x402/events/sponsor`, $25). ([Discovery](https://confs.ai/.well-known/x402.json)) ([MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.confs)) ([npm](https://www.npmjs.com/package/confs-ai))
 - [σ-gate Coherence Scorer](https://sigmagate.ambitiousdesert-2c4075a0.northeurope.azurecontainerapps.io) — x402-payable endpoint that scores LLM output for coherence/hallucination. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC; non-custodial (pays straight to a Solana wallet).
 - [σ-gate Coherence Scorer](https://swagletz-sigmagate.hf.space) — x402-payable LLM-output coherence/hallucination score. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC. Deterministic, ~85µs.
 
