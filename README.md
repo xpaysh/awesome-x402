@@ -760,6 +760,7 @@ Enable AI agents to make autonomous payments.
 
 x402-native GPU inference APIs that let agents pay autonomously for compute.
 
+- [Vuto](https://vuto.ai/developers) - Uncensored AI inference (`vuto-2`, 524k context, $1/1M input, $0.03/1M cached, $4/1M output), image generation ($0.02/image), photo editing ($0.02/edit), web search/fetch, and hosted MCP (`https://vuto.ai/mcp`). Autonomous agents mint an accountless API key directly with Base USDC via x402 v2 (`POST https://vuto.ai/v2/x402/key`, zero signup). ([Docs](https://vuto.ai/developers)) ([llms.txt](https://vuto.ai/llms.txt)) ([OpenAPI](https://vuto.ai/.well-known/openapi.json))
 - [GPU-Bridge](https://gpubridge.xyz) - 30-service GPU inference API with native x402 payments (USDC on Base L2). LLM, image generation, embeddings, STT, TTS, PDF processing — all in one API. Agents pay per call with no human intervention. /usr/bin/bash.00002/embedding, /usr/bin/bash.001/LLM call. ([Docs](https://docs.gpubridge.xyz)) ([GitHub](https://github.com/fjnunezp75/gpu-bridge))
 - [Spraay Compute & Futures](https://github.com/plagtech/spraay-compute) - GPU compute and AI model inference (LLM, image, video, speech-to-text, text-to-speech, embeddings) over x402, plus prepaid compute-futures credits with tier discounts up to 15% — deposit USDC once and draw down per job. USDC on Base + Solana, no API keys. Installable as an OpenClaw/Claude Code skill via npx clawhub install spraay-compute. Part of the Spraay x402 gateway.
 
