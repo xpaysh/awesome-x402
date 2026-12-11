@@ -952,7 +952,7 @@ Tools and resources for testing x402 implementations
 
 ### Conformance Testing
 
-- [x402-conformance](https://github.com/atsp-protocol/x402-conformance) - Experimental Apache-2.0 GitHub Action and CLI that checks x402 V2 facilitators and resource servers (Solana first) for double settlement, memo replay, credit on `settlement_pending` and credit on broken `/settle` answers; live mode is GET-only.
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) - Open conformance and safety checks for x402 facilitators, resource servers and clients (85 checks), as a CLI, pytest plugin, GitHub Action and MCP server; never pays or touches mainnet.
 
 
 ## 📚 Tutorials & Learning Resources
