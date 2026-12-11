@@ -950,6 +950,10 @@ Tools and resources for testing x402 implementations
 - [Base Sepolia USDC Faucet](https://faucet.circle.com/) - Get test USDC.
 - [Base Sepolia Bridge](https://bridge.base.org/) - Bridge test ETH.
 
+### Conformance Testing
+
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) - Open conformance and safety checks for x402 facilitators, resource servers and clients (85 checks), as a CLI, pytest plugin, GitHub Action and MCP server; never pays or touches mainnet.
+
 
 ## 📚 Tutorials & Learning Resources
 
