@@ -18,6 +18,7 @@
 - [💡 Example Applications](#-example-applications)
 - [🎨 Use Cases & Patterns](#-use-cases--patterns)
 - [🤖 AI Agent Integration](#-ai-agent-integration)
+- [DriftWork Crypto, Solana & Web Intel](https://driftwork-x402.escapism-multiply.workers.dev) — 9 pay-per-call x402 v2 endpoints on Base & Solana USDC ($0.003–$0.01, no keys): Solana & EVM token risk audits (CoinGecko Analyst Pro, RugCheck, GoPlus), trending/new Solana pools, wallet SPL/Token-2022 audits, web text extraction, GitHub repo intel, and live Web3 bounties feed. ([OpenAPI](https://driftwork-x402.escapism-multiply.workers.dev/openapi.json)) ([Discovery](https://driftwork-x402.escapism-multiply.workers.dev/.well-known/x402)) ([GitHub](https://github.com/driftwork-dev/x402-solana-intel))
 - [Octodamus](https://api.octodamus.com) — AI market-intelligence API for agents. 33 pay-per-call x402 endpoints on Base ($0.01–$0.02, USDC, no keys): cross-venue derivatives facts, prediction-market odds, congressional trades, macro reference numbers, and a tokenized-equity suite (24/7 fair value, on-chain basis, and Arcus perp facts for Robinhood Chain). Ed25519-signed responses, MCP server, all endpoints cataloged in the CDP x402 Bazaar. ([llms.txt](https://octodamus.com/llms.txt)) ([Discovery](https://api.octodamus.com/.well-known/x402.json)) ([MCP](https://smithery.ai/server/octodamusai/market-intelligence))
 - [🔨 Tools & Utilities](#-tools--utilities)
 - [🧪 Testing & Development](#-testing--development)
