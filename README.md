@@ -407,6 +407,8 @@ Major tech companies leveraging x402 in production include **Coinbase** (Native 
 - [b0xM4](https://b0xm4-solana-pulse.mulberry-boar.workers.dev) - **Meridian-powered Solana DLMM screener.** Real-time TVL, volume, organic score, smart wallet tracking, token safety, fee/TVL yield ranking. 5 endpoints, $0.0001–0.0005 USDC/call. Payout 7P7w3M9yQs5P... on Solana.
 - [agentfeeds.jp](https://api.agentfeeds.jp) - Japan regulatory, sanctions & DEX market data for AI agents. 27 paid endpoints ($0.001-$0.05) covering FSA/e-Gov regulatory events, MOF/OFAC sanctions screening, and Base DEX spread/peg statistics. REST + MCP.
 
+- [Ledger & Loom](https://ledger-and-loom.vercel.app) - Agent-first commerce superstore (38 live SKUs: 18 US/CA dropship kits, 7 zero-subscription offline desktop apps, and 8 2027 Financial OS workbooks) with HTTP 402 x402 settlement in native Base mainnet USDC (`eip155:8453`), EIP-191 fulfillment verification, no-auth Streamable-HTTP MCP server (5 tools across 70 portfolio SKUs), Google A2A Agent Card, and OpenAPI 3.1. ([Discovery](https://ledger-and-loom.vercel.app/.well-known/x402.json) | [x402 API](https://ledger-and-loom.vercel.app/api/x402/) | [MCP](https://ledger-and-loom.vercel.app/api/mcp/) | [A2A Card](https://ledger-and-loom.vercel.app/.well-known/agent.json) | [llms.txt](https://ledger-and-loom.vercel.app/llms.txt) | [GitHub](https://github.com/alexcarney460-hue/ledger-and-loom-agent-commerce))
+
 ## 🛠️ SDKs & Client Libraries
 
 Client libraries for making x402 payments.
