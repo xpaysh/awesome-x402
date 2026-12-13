@@ -28,6 +28,7 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Cloudflare Announcement of the x402 Foundation](https://blog.cloudflare.com/x402/)
 
 ### Ecosystem
+- [LensExtract](https://lens-extract-x402.alkeke45.workers.dev) - 23 pay-per-call x402 APIs for AI agents in USDC on Base, no API key or signup: web page to clean markdown ($0.001), weather forecast ($0.002), crypto spot prices/OHLC, multi-chain gas, BTC fees, token info, domain DNS/RDAP intel, email validation, crypto news, trending tokens, stablecoin flows, URL metadata, Morpho vault audit/APY, DeFi yields, token guard, momentum, peg monitor, fear & greed, wallet scan and ENS lookup ($0.005-$0.10). ([Discovery](https://lens-extract-x402.alkeke45.workers.dev/.well-known/x402) | [OpenAPI](https://lens-extract-x402.alkeke45.workers.dev/openapi.json))
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
