@@ -1215,6 +1215,8 @@ Projects building with or extending x402.
 - [Viridis Agent Fleet](https://mcp.viridisconservation.com/agents) - Five deterministic carbon and compliance tools payable per call with x402 USDC on Base, covering quantity takeoff, GHG inventory, CSRD/IFRS S2 disclosure, clean-energy tax credits, and regulatory scanning. Includes a [free dry-run quickstart](https://mcp.viridisconservation.com/quickstart) and [open-source five-route demo client](https://github.com/jdhart81/viridis-agent-fleet/blob/main/scripts/x402_demo_client.py).
 
 ### Data & Social APIs
+
+- [GeoMacro Risk Gate](https://geomacro.live) - Pre-execution geopolitical, macro/FX, and critical minerals risk gate for AI agents and settlement systems. Pay-per-call x402 v2 USDC ($0.05 FOCUSED, $0.15 STANDARD, $0.25 COMPLEX) on Base, Polygon, and Arc with Ed25519-signed verdicts and MCP server support. ([x402 Endpoint](https://geomacro.live/api/v1/payments/usdc-risk-gate)) ([MCP](https://www.npmjs.com/package/geomacro-risk-gate-mcp)) ([llms-full.txt](https://geomacro.live/llms-full.txt))
 - [IPIntel.ai](https://ipintel.ai/x402-api) - Machine-payable IP threat intelligence lookup via x402 on Base. Pay $0.001 USDC per IP lookup, no account or API key required. Returns JSON risk scoring, ASN/ISP context, hosting/proxy/Tor indicators, bot signals, and infrastructure metadata. Endpoint: `https://api.ipintel.ai/x402/?ip={ip}`. OpenAPI: `https://api.ipintel.ai/openapi.json`.
 
 - [Jeeves-DeepSeek](https://jeeves.originaltorrent.com) — Pay-per-call DeepSeek chat completions API via x402 micropayments on Base mainnet. No signup or API keys required. OpenAI-compatible endpoint at /v1/chat/completions. $0.01 USDC per request on Base.
