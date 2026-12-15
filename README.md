@@ -952,7 +952,7 @@ Tools and resources for testing x402 implementations
 
 ### Conformance Testing
 
-- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) - Open conformance and safety checks for x402 facilitators, resource servers and clients (85 checks), as a CLI, pytest plugin, GitHub Action and MCP server; never pays or touches mainnet.
+- [x402 Conformance](https://github.com/atsp-protocol/x402-conformance) - Open conformance and safety checks for x402 facilitators, resource servers and clients (85 checks), as a CLI, pytest plugin, GitHub Action and MCP server. It never spends real money: against live services it sends unpaid requests only, and its payment checks use test tokens on a testnet or a local double.
 
 
 ## 📚 Tutorials & Learning Resources
