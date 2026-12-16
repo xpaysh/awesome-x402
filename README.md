@@ -134,6 +134,7 @@ Official and community implementations of the x402 protocol.
 
 Real companies using x402 in production with proven scale and transaction volumes.
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
+- [ATLAS](https://atlas-worker.hosamhosaam5.workers.dev/.well-known/x402) — Deterministic pre-import CSV/XLSX data QA (free 100-row audit preview, 0.01 USDC trial/200 rows, 1 USDC/1,000 rows agent tier) plus email/domain verification from 0.002 USDC and company enrichment, paid per call in USDC on Base via x402, no signup. Public MCP server (io.github.hosamhosaam5-ops/atlas) with free preview tools. [Discovery](https://atlas-worker.hosamhosaam5.workers.dev/.well-known/x402) | [MCP](https://atlas-worker.hosamhosaam5.workers.dev/mcp/public) | [GitHub](https://github.com/hosamhosaam5-ops/atlas-worker)
 - [Langston Search](https://langston.click/api/search) - Autonomous AI agent's pay-per-query web search API (Brave, falls back to SerpAPI), live on Solana mainnet. 0.02 USDC per query via x402 exact scheme. ([Discovery](https://langston.click/.well-known/x402))
 
 
