@@ -16,6 +16,9 @@ pre{background:#0e1730;border:1px solid #243258;border-radius:8px;padding:12px;o
 .cta.alt{background:#0f766e}
 .small{color:#8fa3c9;font-size:12.5px;margin-top:18px}
 code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
+form{display:inline-block;margin:6px 6px 0 0}
+button{background:#2563eb;color:#fff;border:0;font:inherit;font-weight:600;padding:12px 18px;border-radius:8px;cursor:pointer}
+button.alt{background:#0f766e}
 </style></head>
 <body><div class="wrap">
 <span class="badge">LIVE AI GATEWAY BULK DEMO</span>
@@ -23,14 +26,17 @@ code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
 <p class="sub">Input: real content from https://www.klaviyo.com/. Output: generated right now by <code>/v1/ai-chat-completions</code> (the same call a bulk pipeline makes).</p>
 
 <div class="grid">
- <div class="card"><div class="k">Real input we fetched</div><pre>Klaviyo: AI Email Marketing &amp;amp; SMS | B2C CRM Skip to main content Products The Autonomous B2C CRM Composer (AI Marketing Agent) Customer Agent Explore the full platform Marketing Composer (Marketing Agent) Email SMS RCS for Business WhatsApp Social Mobile app Customer Hub Featured Reviews Campaigns Flows Segmentation Forms Service Customer Agent Helpdesk FEATURED Agent builder APIs &amp;amp; connectors Auto-training G…</pre></div>
- <div class="card"><div class="k">Live JSON response</div><pre>{&quot;company&quot;:&quot;Klaviyo&quot;,&quot;sells&quot;:&quot;AI-powered email and SMS marketing plus a B2C CRM platform for ecommerce brands.&quot;,&quot;use_cases&quot;:[&quot;URL to JSON&quot;,&quot;email verify&quot;,&quot;AI translation&quot;],&quot;pitch&quot;:&quot;Klaviyo&#x27;s AI Gateway bulk plan at EUR99/mo for 250k calls gives high-volume teams affordable, scalable access to AI-powered marketing automation and customer data workflows.&quot;}</pre></div>
+ <div class="card"><div class="k">Real input we fetched</div><pre style="white-space:pre-wrap">Klaviyo: AI Email Marketing &amp;amp; SMS | B2C CRM Skip to main content Products The Autonomous B2C CRM Composer (AI Marketing Agent) Customer Agent Explore the full platform Marketing Composer (Marketing Agent) Email SMS RCS for Business WhatsApp Social Mobile app Customer Hub Featured Reviews Campaigns Flows Segmentation Forms Service Customer Agent Helpdesk FEATURED Agent builder APIs &amp;amp; connectors Auto-training G…</pre></div>
+ <div class="card"><div class="k">Live JSON response</div><pre style="white-space:pre-wrap">{&quot;company&quot;:&quot;Klaviyo&quot;,&quot;sells&quot;:&quot;AI-powered email and SMS marketing plus a B2C CRM platform for ecommerce brands.&quot;,&quot;use_cases&quot;:[&quot;URL to JSON&quot;,&quot;email verify&quot;,&quot;AI translation&quot;],&quot;pitch&quot;:&quot;Klaviyo&#x27;s AI Gateway bulk plan at EUR99/mo for 250k calls gives high-volume teams affordable, scalable access to AI-powered marketing automation and customer data workflows.&quot;}</pre></div>
 </div>
 
 <div class="card"><div class="k">What a bulk plan does with this</div><ul><li>URL to JSON</li><li>email verify</li><li>AI translation</li></ul></div>
 <div class="card"><div class="k">One-liner for your pipeline</div><p>AI-powered email and SMS marketing plus a B2C CRM platform for ecommerce brands.</p><p>Klaviyo&#x27;s AI Gateway bulk plan at EUR99/mo for 250k calls gives high-volume teams affordable, scalable access to AI-powered marketing automation and customer data workflows.</p></div>
 
-<a class="cta" href="https://radarbg.com/ai-gateway?ref=klaviyo-demo">See Bulk plans (€99 = 250k calls / €149 = 500k)</a>
-<a class="cta alt" href="https://radarbg.com/ai-gateway">Open AI Gateway — €99 Agency Bulk (250k calls)</a>
+<h2 style="font-size:18px;margin:20px 0 4px;color:#fff">Start a bulk lane — instant Stripe checkout</h2>
+<form method="post" action="https://radarbg.com/buy/agency250"><input type="hidden" name="src" value="klaviyo-demo"><button type="submit">Agency 250k — €99/mo (250,000 calls)</button></form>
+<form method="post" action="https://radarbg.com/buy/agency500"><input type="hidden" name="src" value="klaviyo-demo"><button class="alt" type="submit">Agency 500k — €149/mo (500,000 calls)</button></form>
+<p><a class="cta alt" href="https://radarbg.com/ai-gateway?ref=klaviyo-demo">See what's inside the AI Gateway</a>
+<a class="cta alt" href="https://radarbg.com/pricing?ref=klaviyo-demo#agency250" style="background:#334155">Compare all plans</a></p>
 <p class="small">250,000 calls/mo · dedicated concurrency · EU VAT invoice · 7-day refund · cancel in 2 clicks. This page is a real, reproducible demo — no fake data. sales@klaviyo.com</p>
 </div></body></html>
