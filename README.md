@@ -1,5 +1,8 @@
 # Awesome X402 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+> **New: n8n AI Gateway node `n8n-nodes-radarbg@0.2.0`** — OpenAI-compatible LLM chat, URL→JSON extract, live SERP + grounded answers, Whisper transcription, translate, invoice & contract AI; **auto-mints a 100-call free trial key (no signup, no card)**. [Install & details](https://radarbg.github.io/awesome-x402/n8n-radarbg-ai-gateway.html) · [npm](https://www.npmjs.com/package/n8n-nodes-radarbg)
+
+
 > ⚡ **The Ultimate x402 Resource Hub** - Everythng you need to build internet-native payments using HTTP 402. Perfect for AI agents, APIs, and micropayments. Build paywalls, monetize services, and enable autonomous agent payments with crypto/USDC. Zero fees, 2-second settlement.
 
 [![GitHub stars](https://img.shields.io/github/stars/xpaysh/awesome-x402?style=social)](https://github.com/xpaysh/awesome-x402)
