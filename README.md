@@ -1,6 +1,7 @@
 # Awesome X402 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > **New: n8n AI Gateway node `n8n-nodes-radarbg@0.2.0`** — OpenAI-compatible LLM chat, URL→JSON extract, live SERP + grounded answers, Whisper transcription, translate, invoice & contract AI; **auto-mints a 100-call free trial key (no signup, no card)**. [Install & details](https://radarbg.github.io/awesome-x402/n8n-radarbg-ai-gateway.html) · [npm](https://www.npmjs.com/package/n8n-nodes-radarbg)
+> **New: Radar Solana/Base 24/7 x402 Poller Starter** — zero-dependency loop for crypto agents: `crypto-fear-greed-market` ($0.002), `crypto-prices-api`, `crypto-news-api`, `solana-token-rug-safety-check` + 1,100+ tools. Pay-per-call USDC on **Solana** or Base, or a **$5 Prepaid Pass** (~1,000–2,500 calls, 3–10x cheaper). [Poller starter](https://github.com/Radarbg/radar-x402-mcp-starter) · [Free 100-call trial key](https://radarbg.com/api/trial-key) · [x402 catalog](https://radarbg.com/.well-known/x402)
 
 
 > ⚡ **The Ultimate x402 Resource Hub** - Everythng you need to build internet-native payments using HTTP 402. Perfect for AI agents, APIs, and micropayments. Build paywalls, monetize services, and enable autonomous agent payments with crypto/USDC. Zero fees, 2-second settlement.
