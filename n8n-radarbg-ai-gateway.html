@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>n8n-nodes-radarbg 0.2.0 — AI Gateway n8n Node (LLM, SERP, Extract, Whisper) + Free 100-Call Trial Key</title>
+<meta name="description" content="Official n8n community node for RadarBG AI Gateway: OpenAI-compatible LLM chat, URL-to-JSON structured extract, live SERP + grounded answers, Whisper transcription, translate, invoice & contract AI. Auto-mints a 100-call free trial key — no signup, no card.">
+<link rel="canonical" href="https://radarbg.com/integrations/n8n">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"n8n-nodes-radarbg","softwareVersion":"0.2.0","operatingSystem":"n8n","applicationCategory":"DeveloperApplication","description":"Official n8n community node for RadarBG AI Gateway (LLM chat, structured extract, live SERP, Whisper transcription, translate, invoice & contract AI) with auto-minted 100-call free trial key.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"100-call free trial key, no card"},"installUrl":"https://www.npmjs.com/package/n8n-nodes-radarbg","url":"https://radarbg.com/ai-gateway"}
+</script>
+<style>
+body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#0b1220;color:#e2e8f0}
+.wrap{max-width:900px;margin:0 auto;padding:40px 20px}
+h1{font-size:32px;line-height:1.2;margin:0 0 12px}
+.sub{color:#94a3b8;font-size:18px;margin-bottom:28px}
+.badge{display:inline-block;background:#14532d;color:#86efac;border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600;margin-bottom:14px}
+pre{background:#111827;border:1px solid #334155;border-radius:10px;padding:16px;overflow:auto;font-size:14px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px}
+th,td{border:1px solid #334155;padding:9px 10px;text-align:left}
+th{background:#1e293b}
+a{color:#93c5fd}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none}
+.primary{background:#22c55e;color:#052e16}
+.secondary{background:#1d4ed8;color:#fff}
+.card{background:#111827;border:1px solid #334155;border-radius:12px;padding:18px 20px;margin:16px 0}
+h2{margin-top:34px;font-size:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">v0.2.0 · LIVE on npm &amp; n8n Community Nodes</span>
+  <h1>n8n-nodes-radarbg — AI Gateway inside n8n, zero signup</h1>
+  <p class="sub">Official n8n community node for RadarBG's Pay-Per-Call AI Gateway: OpenAI-compatible LLM chat, URL/text → strict JSON extraction, live web SERP + grounded answers, Whisper transcription, translation, invoice &amp; contract AI — and EU finance/compliance APIs. <strong>Auto-mints a 100-call free trial key (<code>rk_...</code>) on first run</strong> — no signup, no card.</p>
+
+  <div class="cta">
+    <a class="btn primary" href="https://radarbg.com/api/trial-key">Get a 100-Call Free Trial Key</a>
+    <a class="btn secondary" href="https://radarbg.com/ai-gateway?ref=gh-n8n-page">AI Gateway Docs &amp; Live Tester</a>
+  </div>
+
+  <h2>Install</h2>
+  <p>In n8n: <strong>Settings → Community Nodes → Install</strong> and enter <code>n8n-nodes-radarbg</code>, or:</p>
+  <pre><code>npm install n8n-nodes-radarbg@0.2.0</code></pre>
+
+  <h2>Operations (all usable as AI Agent tools)</h2>
+  <table>
+    <tr><th>Operation</th><th>Endpoint</th><th>Price</th><th>What it does</th></tr>
+    <tr><td>AI Chat Completion (LLM)</td><td><code>/v1/ai-chat-completions</code></td><td>$0.002</td><td>OpenAI-compatible LLM (fast/smart/qwen), optional JSON mode + system prompt</td></tr>
+    <tr><td>AI Structured Extract</td><td><code>/v1/ai-structured-extract</code></td><td>$0.004</td><td>URL or text → strict JSON matching fields/schema (Firecrawl Extract alt)</td></tr>
+    <tr><td>AI Live SERP Search</td><td><code>/v1/serp-live-search</code></td><td>$0.003</td><td>Live ranked search results + optional AI grounded answer with citations</td></tr>
+    <tr><td>AI Whisper Transcription</td><td><code>/v1/ai-audio-transcribe</code></td><td>$0.005</td><td>Whisper Large v3 Turbo from audio URL/base64 + optional summary</td></tr>
+    <tr><td>AI Translate / Rewrite</td><td><code>/v1/ai-translate-rewrite</code></td><td>$0.002</td><td>Translate, rewrite, proofread preserving Markdown/HTML</td></tr>
+    <tr><td>AI Invoice &amp; Receipt Parser</td><td><code>/v1/ai-invoice-receipt-parse</code></td><td>$0.005</td><td>Strict accounting JSON with math verification</td></tr>
+    <tr><td>AI Contract Risk Audit</td><td><code>/v1/ai-contract-risk-audit</code></td><td>$0.010</td><td>NDA/MSA red-flag scan, 0–100 risk score, redlines</td></tr>
+    <tr><td>Mint 100-Call Free Trial Key</td><td><code>/api/trial-key</code></td><td>Free</td><td>Mint an <code>rk_</code> trial key directly in a workflow</td></tr>
+  </table>
+
+  <div class="card">
+    <strong>How auto-mint works:</strong> leave the RadarBG API credential empty. On first execution the node calls <code>POST https://radarbg.com/api/trial-key</code> with <code>source:"n8n"</code>, stores the returned key in workflow static data, and reuses it. Bring your own key from <a href="https://radarbg.com/ai-gateway?ref=gh-n8n-page">radarbg.com/ai-gateway</a> anytime.
+  </div>
+
+  <h2>30-second workflow example</h2>
+  <pre><code>// Trigger: Webhook / Schedule
+// Node 1: RadarBG → AI Structured Extract (URL/Text → JSON)
+//   URL    = {{ $json.url }}
+//   Fields = title,summary,price,company
+// Node 2: RadarBG → AI Chat Completion (LLM)
+//   Prompt = Summarize this extracted JSON for a sales rep: {{ JSON.stringify($json) }}
+// Node 3: Google Sheets / Slack / CRM</code></pre>
+
+  <h2>More</h2>
+  <ul>
+    <li><a href="https://www.npmjs.com/package/n8n-nodes-radarbg">npm: n8n-nodes-radarbg@0.2.0</a></li>
+    <li><a href="https://github.com/Radarbg/radar-mcp-server">MCP server + stdio bridge (npx @martinpython/radar-mcp-x402)</a></li>
+    <li><a href="https://radarbg.com/mcp/x402-core">Remote MCP (24-tool hero loop)</a> · <a href="https://radarbg.com/micropay">$5 Prepaid Pass</a></li>
+    <li><a href="https://radarbg.com/integrations/n8n?ref=gh-n8n-page">Ready-made n8n templates</a></li>
+  </ul>
+  <p style="color:#64748b;font-size:13px">RadarBG — pay-per-call AI &amp; data APIs. x402 USDC on 5 chains, card prepaid pass, or 100-call free trial key.</p>
+</div>
+</body>
+</html>
