@@ -1,5 +1,7 @@
 # Awesome X402 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+> **OpenAI SDK drop-in (LIVE, verified with official `openai` Python SDK 3.71.0):** `base_url = https://radar-openai-gateway.saft-validator.workers.dev/v1` with your `rk_...` trial key (free 100 calls: `POST https://radarbg.com/api/trial-key`). Supports `/v1/chat/completions` (incl. `stream: true`), `/v1/models`, `/v1/structured-extract`, `/v1/serp`, `/v1/ai-audio-transcribe`, with permissive CORS + `X-Radar-Quota-*` headers. Source: https://github.com/Radarbg/radar-openai-gateway
+
 > **New: Radar Solana Rug Watchdog (24/7 x402 agent poller)** — zero-dep script + GitHub Actions + LangChain/CrewAI/AutoGen/n8n snippets watching Solana SPL mints with `solana-token-rugcheck-liquidity-intel` ($0.004/call, RugCheck + DexScreener SAFE/CAUTION/RUG_ALERT verdict) or `--bulk` 15 mints for $0.05; #1 repeated paid route on 2026-12-16 (10 calls in 4 min). $5 Prepaid Pass = ~1,250 calls: https://radarbg.com/pay-usdc?ref=github-solana-rug-watchdog — https://github.com/Radarbg/solana-rug-watchdog
 
 > **New: Radar 24/7 Bulk/B2B/DeFi Cron Loops** — 3 verified bulk desks (`$0.05–$0.075`, 1 call = 10–25 items): `bulk-b2b-work-email-finder` (25 leads), `bulk-defi-protocol-risk-desk` (15 protocols), `bulk-website-contact-finder` (10 sites) + cron recipes in [Radarbg/radar-x402-mcp-starter](https://github.com/Radarbg/radar-x402-mcp-starter); Python CLI on PyPI: `pip install radarbg-ai` (v1.1.0).
