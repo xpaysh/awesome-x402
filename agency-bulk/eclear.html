@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>eClear — live AI Gateway bulk demo | RadarBG</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#e6ecff;margin:0;padding:28px 16px;line-height:1.5}
+.wrap{max-width:920px;margin:0 auto}
+.badge{display:inline-block;background:#1b2a52;color:#7dd3fc;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.3px}
+h1{margin:10px 0 6px;font-size:28px;color:#fff}
+.sub{color:#a9b8d9;margin:0 0 22px;font-size:15px}
+.card{background:#131b33;border:1px solid #243258;border-radius:10px;padding:14px;margin:12px 0}
+.card .k{font-size:12px;color:#7dd3fc;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+pre{background:#0e1730;border:1px solid #243258;border-radius:8px;padding:12px;overflow:auto;font-size:12.5px;color:#cfe0ff;white-space:pre-wrap}
+.cta{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:8px;margin:6px 6px 0 0}
+.cta.alt{background:#0f766e}
+.small{color:#8fa3c9;font-size:12.5px;margin-top:18px}
+code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
+form{display:inline-block;margin:6px 6px 0 0}
+button{background:#2563eb;color:#fff;border:0;font:inherit;font-weight:600;padding:12px 18px;border-radius:8px;cursor:pointer}
+button.alt{background:#0f766e}
+</style></head>
+<body><div class="wrap">
+<span class="badge">LIVE AI GATEWAY BULK DEMO</span>
+<h1>RadarBG AI Gateway — bulk demo for eClear</h1>
+<p class="sub">Input: real content from https://eclear.com/. Output: generated right now by <code>/v1/ai-chat-completions</code> (the same call a bulk pipeline makes).</p>
+
+<div class="grid">
+ <div class="card"><div class="k">Real input we fetched</div><pre>Tax Technology for VAT &amp; Customs Compliance in Europe | eClear ✨ Black Week VAT ID Check: up to 30% off your first year · 23 Nov – 07 Dec See Plans × Products Services Newsroom Group English Deutsch Français Italiano Free Trial eClear Tax Suite VAT Classification Precise VAT rates for your entire catalog — automated, across the EU27. CheckVAT ID Automatic validation of VAT IDs across Europe. SAP VAT ID Validation Automated VAT ID validation directly in SAP. VAT Filing Direct connection to VAT authorities across the…</pre></div>
+ <div class="card"><div class="k">Live JSON response</div><pre>{&quot;company&quot;: &quot;eClear&quot;, &quot;sells&quot;: &quot;eClear sells tax technology software for VAT and customs compliance across Europe, including VAT classification, VAT ID validation, VAT filing, and AI-supported customs classification.&quot;, &quot;use_cases&quot;: [&quot;Automated VAT rate classification for EU catalogs&quot;, &quot;VAT ID validation across Europe and SAP&quot;, &quot;AI-supported customs classification and compliance workflows&quot;], &quot;pitch&quot;: &quot;A bulk EUR99/250k or EUR149/500k AI Gateway plan helps eClear scale its AI Agents and compliance workflows cost-effectively across many European customer and product scenarios.&quot;}</pre></div>
+</div>
+
+<div class="card"><div class="k">What a bulk plan does with this</div><ul><li>Automated VAT rate classification for EU catalogs</li><li>VAT ID validation across Europe and SAP</li><li>AI-supported customs classification and compliance workflows</li></ul></div>
+<div class="card"><div class="k">One-liner for your pipeline</div><p>eClear sells tax technology software for VAT and customs compliance across Europe, including VAT classification, VAT ID validation, VAT filing, and AI-supported customs classification.</p><p>A bulk EUR99/250k or EUR149/500k AI Gateway plan helps eClear scale its AI Agents and compliance workflows cost-effectively across many European customer and product scenarios.</p></div>
+
+<h2 style="font-size:18px;margin:20px 0 4px;color:#fff">Start a bulk lane — instant Stripe checkout</h2>
+<form method="post" action="https://radarbg.com/buy/agency250"><input type="hidden" name="src" value="eclear-demo"><button type="submit">Agency 250k — €99/mo (250,000 calls)</button></form>
+<form method="post" action="https://radarbg.com/buy/agency500"><input type="hidden" name="src" value="eclear-demo"><button class="alt" type="submit">Agency 500k — €149/mo (500,000 calls)</button></form>
+<p><a class="cta alt" href="https://radarbg.com/ai-gateway?ref=eclear-demo">See what's inside the AI Gateway</a>
+<a class="cta alt" href="https://radarbg.com/pricing?ref=eclear-demo#agency250" style="background:#334155">Compare all plans</a></p>
+<p class="small">250,000 or 500,000 calls/mo · dedicated concurrency (240–360 req/min) · EU VAT invoice · 7-day refund · cancel in 2 clicks. This page is a real, reproducible demo — no fake data. Contact: info@eclear.com</p>
+</div></body></html>
