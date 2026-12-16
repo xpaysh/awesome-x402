@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document Intelligence (ex-Klippa) — live AI Gateway bulk demo | RadarBG</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#e6ecff;margin:0;padding:28px 16px;line-height:1.5}
+.wrap{max-width:920px;margin:0 auto}
+.badge{display:inline-block;background:#1b2a52;color:#7dd3fc;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.3px}
+h1{margin:10px 0 6px;font-size:28px;color:#fff}
+.sub{color:#a9b8d9;margin:0 0 22px;font-size:15px}
+.card{background:#131b33;border:1px solid #243258;border-radius:10px;padding:14px;margin:12px 0}
+.card .k{font-size:12px;color:#7dd3fc;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+pre{background:#0e1730;border:1px solid #243258;border-radius:8px;padding:12px;overflow:auto;font-size:12.5px;color:#cfe0ff;white-space:pre-wrap}
+.cta{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:8px;margin:6px 6px 0 0}
+.cta.alt{background:#0f766e}
+.small{color:#8fa3c9;font-size:12.5px;margin-top:18px}
+code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
+form{display:inline-block;margin:6px 6px 0 0}
+button{background:#2563eb;color:#fff;border:0;font:inherit;font-weight:600;padding:12px 18px;border-radius:8px;cursor:pointer}
+button.alt{background:#0f766e}
+</style></head>
+<body><div class="wrap">
+<span class="badge">LIVE AI GATEWAY BULK DEMO</span>
+<h1>RadarBG AI Gateway — bulk demo for Document Intelligence (ex-Klippa)</h1>
+<p class="sub">Input: real content from https://www.klippa.com/. Output: generated live by our HTTP JSON endpoint (<code>/api/ai-gateway/try</code>, same engine as <code>/v1/ai-chat-completions</code>).</p>
+
+<div class="grid">
+ <div class="card"><div class="k">Real input we fetched</div><pre>Document Intelligence B.V. (ex-Klippa) - AI Documentverwerking +31 50 2111631 Login: SpendControl / AI.dp Contact Producten Doxis AI.dp Intelligent Document Processing Platform Modules Scan en herken (OCR) data extractie Documentconversie Documentclassificatie Data Anonimisering Documentverificatie Fraudedetectie Identiteitsverificatie Bewijs van identiteit Bewijs van inkomen Leeftijdsverificatie Liveness detection NFC-verificatie Selfie verificatie Human-In-The-Loop Workflow Builder Prompt Builder Doxis AI.dp API s OCR API Documentverificatie API Identiteitsverificatie API API key aanvragen Documentatie Doxis AI.dp SDK s OCR SDK Document Scanning SDK Prijskaart Scanning SDK Identiteitsverif…</pre></div>
+ <div class="card"><div class="k">Live JSON response</div><pre>{
+ &quot;company&quot;: &quot;Document Intelligence B.V. (ex-Klippa)&quot;,
+ &quot;sells&quot;: [
+  &quot;Doxis AI.dp Intelligent Document Processing Platform&quot;,
+  &quot;Scan en herken (OCR) data extractie&quot;,
+  &quot;Documentconversie&quot;,
+  &quot;Documentclassificatie&quot;,
+  &quot;Data Anonimisering&quot;,
+  &quot;Documentverificatie&quot;,
+  &quot;Fraudedetectie&quot;,
+  &quot;Identiteitsverificatie&quot;,
+  &quot;Bewijs van identiteit&quot;,
+  &quot;Bewijs van inkomen&quot;,
+  &quot;Leeftijdsverificatie&quot;,
+  &quot;Liveness detection&quot;,
+  &quot;NFC-verificatie&quot;,
+  &quot;Selfie verificatie&quot;,
+  &quot;Human-In-The-Loop&quot;,
+  &quot;Workflow Builder&quot;,
+  &quot;Prompt Builder&quot;,
+  &quot;Doxis AI.dp API&#x27;s&quot;,
+  &quot;OCR API&quot;,
+  &quot;Documentverificatie API&quot;,
+  &quot;Identiteitsverificatie API&quot;,
+  &quot;Doxis AI.dp SDK&#x27;s&quot;,
+  &quot;OCR SDK&quot;,
+  &quot;Document Scanning SDK&quot;,
+  &quot;Prijskaart Scanning SDK&quot;,
+  &quot;Identiteitsverificatie SDK&quot;,
+  &quot;Digitale postkamer&quot;,
+  &quot;E-facturatie&quot;,
+  &quot;E-facturatie API&quot;,
+  &quot;E-facturen ontvangen&quot;,
+  &quot;E-facturen versturen&quot;,
+  &quot;Peppol ID aanvragen&quot;,
+  &quot;SpendControl Spend Management&quot;,
+  &quot;Digitaal Declareren&quot;,
+  &quot;Autorisatieflows&quot;,
+  &quot;CO2-registratie&quot;,
+  &quot;Kilometervergoedingen&quot;,
+  &quot;Onkostenvergoedingen&quot;,
+  &quot;Factuurverwerking&quot;,
+  &quot;Zakelijke Creditcards&quot;,
+  &quot;Fysieke Creditcards&quot;,
+  &quot;Virtuele Creditcards&quot;,
+  &quot;White Label&quot;,
+  &quot;Integraties&quot;
+ ],
+ &quot;use_cases&quot;: [
+  &quot;Financiële dienstverlening&quot;,
+  &quot;Logistiek en transport&quot;,
+  &quot;Maakindustrie&quot;,
+  &quot;Detailhandel&quot;,
+  &quot;Juridisch&quot;,
+  &quot;Gezondheidszorg&quot;,
+  &quot;Publieke sector&quot;,
+  &quot;Financiële documenten&quot;,
+  &quot;HR documenten&quot;,
+  &quot;Identiteitsdocumenten&quot;,
+  &quot;Juridische documenten&quot;,
+  &quot;Logistieke documenten&quot;
+ ],
+ &quot;pitch&quot;: null
+}</pre></div>
+</div>
+
+<div class="card"><div class="k">What a bulk plan does with this</div><ul><li>Financiële dienstverlening</li><li>Logistiek en transport</li><li>Maakindustrie</li><li>Detailhandel</li><li>Juridisch</li></ul></div>
+<div class="card"><div class="k">What the call returned</div><pre>- Doxis AI.dp Intelligent Document Processing Platform
+- Scan en herken (OCR) data extractie
+- Documentconversie
+- Documentclassificatie
+- Data Anonimisering
+- Documentverificatie
+- Fraudedetectie
+- Identiteitsverificatie</pre></div>
+
+<h2 style="font-size:18px;margin:20px 0 4px;color:#fff">Start a bulk lane — instant Stripe checkout</h2>
+<form method="post" action="https://radarbg.com/buy/agency250"><input type="hidden" name="src" value="klippa-demo"><button type="submit">Agency 250k — €99/mo (250,000 calls)</button></form>
+<form method="post" action="https://radarbg.com/buy/agency500"><input type="hidden" name="src" value="klippa-demo"><button class="alt" type="submit">Agency 500k — €149/mo (500,000 calls)</button></form>
+<p><a class="cta alt" href="https://radarbg.com/ai-gateway?ref=klippa-demo">See what's inside the AI Gateway</a>
+<a class="cta alt" href="https://radarbg.com/pricing?ref=klippa-demo#agency250" style="background:#334155">Compare all plans</a></p>
+<p class="small">250,000 or 500,000 calls/mo · dedicated concurrency (240–360 req/min) · EU VAT receipt · 7-day refund · cancel in 2 clicks. Real, reproducible demo — no fake data. Contact: support@klippa.com</p>
+</div></body></html>
