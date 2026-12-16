@@ -16,6 +16,9 @@ pre{background:#0e1730;border:1px solid #243258;border-radius:8px;padding:12px;o
 .cta.alt{background:#0f766e}
 .small{color:#8fa3c9;font-size:12.5px;margin-top:18px}
 code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
+form{display:inline-block;margin:6px 6px 0 0}
+button{background:#2563eb;color:#fff;border:0;font:inherit;font-weight:600;padding:12px 18px;border-radius:8px;cursor:pointer}
+button.alt{background:#0f766e}
 </style></head>
 <body><div class="wrap">
 <span class="badge">LIVE AI GATEWAY BULK DEMO</span>
@@ -23,14 +26,17 @@ code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
 <p class="sub">Input: real content from https://salesforge.ai/. Output: generated right now by <code>/v1/ai-chat-completions</code> (the same call a bulk pipeline makes).</p>
 
 <div class="grid">
- <div class="card"><div class="k">Real input we fetched</div><pre>Salesforge | Forge Pipeline With Unlimited LinkedIn, Email &amp;amp; AI SDR Outreach Limited Time: Get 100 Free Credits With Leadsforge.ai - Search Engine To Find The Best Leads. Sign Up Now Products FORGES Forge Stack Explore all the Forges Agent Frank #1 AI SDR Calendio Calendly For Sales Teams Leadsforge Search Engine For Leads Primeforge Google &amp;amp; MS365 Infrastructure Infraforge Private Email Infrastructure Mailfo…</pre></div>
- <div class="card"><div class="k">Live JSON response</div><pre>{&quot;company&quot;:&quot;Salesforge&quot;,&quot;sells&quot;:&quot;Salesforge provides AI SDR outreach, lead discovery, and email infrastructure tools to help sales teams build pipeline at scale.&quot;,&quot;use_cases&quot;:[&quot;LinkedIn and email outreach automation&quot;,&quot;B2B lead and email finding&quot;,&quot;Email deliverability and sending infrastructure&quot;],&quot;pitch&quot;:&quot;Salesforge&#x27;s AI Gateway bulk plan gives you 250k AI calls per month for EUR99, powering outreach, lead enrichment, and personalization at scale.&quot;}</pre></div>
+ <div class="card"><div class="k">Real input we fetched</div><pre style="white-space:pre-wrap">Salesforge | Forge Pipeline With Unlimited LinkedIn, Email &amp;amp; AI SDR Outreach Limited Time: Get 100 Free Credits With Leadsforge.ai - Search Engine To Find The Best Leads. Sign Up Now Products FORGES Forge Stack Explore all the Forges Agent Frank #1 AI SDR Calendio Calendly For Sales Teams Leadsforge Search Engine For Leads Primeforge Google &amp;amp; MS365 Infrastructure Infraforge Private Email Infrastructure Mailfo…</pre></div>
+ <div class="card"><div class="k">Live JSON response</div><pre style="white-space:pre-wrap">{&quot;company&quot;:&quot;Salesforge&quot;,&quot;sells&quot;:&quot;Salesforge provides AI SDR outreach, lead discovery, and email infrastructure tools to help sales teams build pipeline at scale.&quot;,&quot;use_cases&quot;:[&quot;LinkedIn and email outreach automation&quot;,&quot;B2B lead and email finding&quot;,&quot;Email deliverability and sending infrastructure&quot;],&quot;pitch&quot;:&quot;Salesforge&#x27;s AI Gateway bulk plan gives you 250k AI calls per month for EUR99, powering outreach, lead enrichment, and personalization at scale.&quot;}</pre></div>
 </div>
 
 <div class="card"><div class="k">What a bulk plan does with this</div><ul><li>LinkedIn and email outreach automation</li><li>B2B lead and email finding</li><li>Email deliverability and sending infrastructure</li></ul></div>
 <div class="card"><div class="k">One-liner for your pipeline</div><p>Salesforge provides AI SDR outreach, lead discovery, and email infrastructure tools to help sales teams build pipeline at scale.</p><p>Salesforge&#x27;s AI Gateway bulk plan gives you 250k AI calls per month for EUR99, powering outreach, lead enrichment, and personalization at scale.</p></div>
 
-<a class="cta" href="https://radarbg.com/ai-gateway?ref=salesforge-demo">See Bulk plans (€99 = 250k calls / €149 = 500k)</a>
-<a class="cta alt" href="https://radarbg.com/ai-gateway">Open AI Gateway — €99 Agency Bulk (250k calls)</a>
+<h2 style="font-size:18px;margin:20px 0 4px;color:#fff">Start a bulk lane — instant Stripe checkout</h2>
+<form method="post" action="https://radarbg.com/buy/agency250"><input type="hidden" name="src" value="salesforge-demo"><button type="submit">Agency 250k — €99/mo (250,000 calls)</button></form>
+<form method="post" action="https://radarbg.com/buy/agency500"><input type="hidden" name="src" value="salesforge-demo"><button class="alt" type="submit">Agency 500k — €149/mo (500,000 calls)</button></form>
+<p><a class="cta alt" href="https://radarbg.com/ai-gateway?ref=salesforge-demo">See what's inside the AI Gateway</a>
+<a class="cta alt" href="https://radarbg.com/pricing?ref=salesforge-demo#agency250" style="background:#334155">Compare all plans</a></p>
 <p class="small">250,000 calls/mo · dedicated concurrency · EU VAT invoice · 7-day refund · cancel in 2 clicks. This page is a real, reproducible demo — no fake data. hey@salesforge.ai</p>
 </div></body></html>
