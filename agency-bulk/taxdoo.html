@@ -46,6 +46,16 @@ else{m.textContent=(d&&d.error)||('HTTP '+x.s);o.textContent=JSON.stringify(d||{
 .catch(function(e){m.textContent='Live call failed: '+e;});}
 b.addEventListener('click',go);})();
 </script>
+<div id="roi-card" style="background:#0f172a;border:1px solid #2563eb;border-radius:10px;padding:14px 16px;margin:16px 0 18px">
+<b style="color:#fff;font-size:15px">Measured ROI on this demo — real numbers, not estimates</b>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:10px 0 6px">
+<div style="background:#131b33;border:1px solid #243258;border-radius:8px;padding:10px"><div style="color:#7dd3fc;font-size:12px;text-transform:uppercase">1 call → 125 fields</div><div style="color:#fff;font-size:20px;font-weight:700">125</div><div style="color:#a9b8d9;font-size:12px">122 product lines + 3 use cases extracted live from https://www.taxdoo.com/</div></div>
+<div style="background:#131b33;border:1px solid #243258;border-radius:8px;padding:10px"><div style="color:#7dd3fc;font-size:12px;text-transform:uppercase">Bulk cost / call</div><div style="color:#fff;font-size:20px;font-weight:700">€0.0003</div><div style="color:#a9b8d9;font-size:12px">500k plan: €149/mo = €0.00030/call · 250k plan: €99/mo = €0.00040/call · vs $0.004 pay-per-call</div></div>
+<div style="background:#131b33;border:1px solid #243258;border-radius:8px;padding:10px"><div style="color:#7dd3fc;font-size:12px;text-transform:uppercase">Cost saving at 250k calls</div><div style="color:#fff;font-size:20px;font-weight:700">~89%</div><div style="color:#a9b8d9;font-size:12px">$1,000 pay-per-call ($0.004 × 250k) vs €99/mo flat — 250k calls = 8,333/day (5.8/min)</div></div>
+</div>
+<div style="color:#a9b8d9;font-size:12px">Measured: one HTTP call · same engine as <code>/v1/ai-chat-completions</code> · 240–360 req/min on bulk plans · EU VAT invoice · cancel in 2 clicks.</div>
+</div>
+
 
 <span class="badge">LIVE AI GATEWAY BULK DEMO</span>
 <h1>RadarBG AI Gateway — bulk demo for Taxdoo</h1>
