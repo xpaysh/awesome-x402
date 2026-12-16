@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anrok — live AI Gateway bulk demo | RadarBG</title>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#e6ecff;margin:0;padding:28px 16px;line-height:1.5}
+.wrap{max-width:920px;margin:0 auto}
+.badge{display:inline-block;background:#1b2a52;color:#7dd3fc;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.3px}
+h1{margin:10px 0 6px;font-size:28px;color:#fff}
+.sub{color:#a9b8d9;margin:0 0 22px;font-size:15px}
+.card{background:#131b33;border:1px solid #243258;border-radius:10px;padding:14px;margin:12px 0}
+.card .k{font-size:12px;color:#7dd3fc;text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+pre{background:#0e1730;border:1px solid #243258;border-radius:8px;padding:12px;overflow:auto;font-size:12.5px;color:#cfe0ff;white-space:pre-wrap}
+.cta{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:8px;margin:6px 6px 0 0}
+.cta.alt{background:#0f766e}
+.small{color:#8fa3c9;font-size:12.5px;margin-top:18px}
+code{background:#0e1730;padding:1px 5px;border-radius:4px;font-size:12px}
+form{display:inline-block;margin:6px 6px 0 0}
+button{background:#2563eb;color:#fff;border:0;font:inherit;font-weight:600;padding:12px 18px;border-radius:8px;cursor:pointer}
+button.alt{background:#0f766e}
+</style></head>
+<body><div class="wrap">
+<span class="badge">LIVE AI GATEWAY BULK DEMO</span>
+<h1>RadarBG AI Gateway — bulk demo for Anrok</h1>
+<p class="sub">Input: real content from https://www.anrok.com/. Output: generated live by our HTTP JSON endpoint (<code>/api/ai-gateway/try</code>, same engine as <code>/v1/ai-chat-completions</code>).</p>
+
+<div class="grid">
+ <div class="card"><div class="k">Real input we fetched</div><pre>The global sales tax and VAT solution built for modern commerce | Anrok HubSpot field. Runs only on anrok-2026.webflow.io. --&gt; Ask your AI assistant to reconcile last month’s tax. Get the answer in seconds, with Anrok MCP. Learn more Back Solutions Use Case Achieving borderless compliance Switching tax software Unified compliance platform Financial optimization Industries Software AI companies eCommerce partners Accounting consulting partners eCommerce agency partners Featured Synthesia consolidates global sales tax and VAT compliance with Anrok Discover how Synthesia eliminated dual system tax reconciliation and reduced global VAT and sales tax compliance to just 4 hours per month with Anro…</pre></div>
+ <div class="card"><div class="k">Live JSON response</div><pre>{
+ &quot;company&quot;: &quot;Anrok&quot;,
+ &quot;sells&quot;: [
+  &quot;Global sales tax and VAT solution&quot;,
+  &quot;Anrok Intelligence (AI)&quot;,
+  &quot;Anrok Atlas MCP&quot;,
+  &quot;Headless tax&quot;,
+  &quot;E-invoicing&quot;,
+  &quot;Sales tax, VAT, GST&quot;,
+  &quot;Integrations: Billing, HRIS&quot;
+ ],
+ &quot;use_cases&quot;: [
+  &quot;Achieving borderless compliance&quot;,
+  &quot;Switching tax software&quot;,
+  &quot;Unified compliance platform&quot;,
+  &quot;Financial optimization&quot;,
+  &quot;Software&quot;,
+  &quot;AI companies&quot;,
+  &quot;eCommerce partners&quot;,
+  &quot;Accounting consulting partners&quot;,
+  &quot;eCommerce agency partners&quot;
+ ],
+ &quot;pitch&quot;: &quot;The global sales tax and VAT solution built for modern commerce. Anrok customers spend only a few hours on sales tax every month.&quot;
+}</pre></div>
+</div>
+
+<div class="card"><div class="k">What a bulk plan does with this</div><ul><li>Achieving borderless compliance</li><li>Switching tax software</li><li>Unified compliance platform</li><li>Financial optimization</li><li>Software</li></ul></div>
+<div class="card"><div class="k">What the call returned</div><pre>- Global sales tax and VAT solution
+- Anrok Intelligence (AI)
+- Anrok Atlas MCP
+- Headless tax
+- E-invoicing
+- Sales tax, VAT, GST
+- Integrations: Billing, HRIS</pre></div>
+
+<h2 style="font-size:18px;margin:20px 0 4px;color:#fff">Start a bulk lane — instant Stripe checkout</h2>
+<form method="post" action="https://radarbg.com/buy/agency250"><input type="hidden" name="src" value="anrok-demo"><button type="submit">Agency 250k — €99/mo (250,000 calls)</button></form>
+<form method="post" action="https://radarbg.com/buy/agency500"><input type="hidden" name="src" value="anrok-demo"><button class="alt" type="submit">Agency 500k — €149/mo (500,000 calls)</button></form>
+<p><a class="cta alt" href="https://radarbg.com/ai-gateway?ref=anrok-demo">See what's inside the AI Gateway</a>
+<a class="cta alt" href="https://radarbg.com/pricing?ref=anrok-demo#agency250" style="background:#334155">Compare all plans</a></p>
+<p class="small">250,000 or 500,000 calls/mo · dedicated concurrency (240–360 req/min) · EU VAT receipt · 7-day refund · cancel in 2 clicks. Real, reproducible demo — no fake data. Contact: hello@anrok.com</p>
+</div></body></html>
