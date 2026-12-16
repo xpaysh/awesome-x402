@@ -1548,7 +1548,7 @@ A composable trio of x402-payable APIs designed to be chained by autonomous agen
 
 ## AI Gateway Bulk demos for B2B agencies (€99/€149 per month)
 
-Live JSON output generated from real agency homepages (Clay, n8n, Smartlead, eClear, Taxdoo, Zenrows, Salesforge, Klaviyo), each with a direct Stripe checkout:
+Live JSON output generated from real agency homepages (Clay, n8n, Smartlead, eClear, Taxdoo, Zenrows, Salesforge, Klaviyo, Klippa, VATStack, Moneybird, sevdesk, Anrok), each with a direct Stripe checkout:
 
 - [Agency bulk demo hub](https://radarbg.github.io/awesome-x402/agency-bulk/index.html?ref=agency-hub)
 - 250,000 calls/month — €99: [pricing](https://radarbg.com/pricing?ref=agency-hub#agency250) · 500,000 calls/month — €149: [pricing](https://radarbg.com/pricing?ref=agency-hub#agency500)
