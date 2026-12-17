@@ -188,6 +188,8 @@ Real companies using x402 in production with proven scale and transaction volume
 
 - [Studio X](https://www.studio-x.cc) - Production image and video generation API with 11 models, per-generation x402 pricing, and USDC settlement on Base. ([OpenAPI](https://www.studio-x.cc/openapi.json) | [x402 discovery](https://www.studio-x.cc/.well-known/x402))
 
+- [BaseGuard402](https://x402.baseguard402.xyz) - Autonomous Base Mainnet x402 v2 microservice suite with 15 pay-per-call USDC endpoints ($0.002–$0.01 per call, zero-settle on 503, 0-USDC free trial `/api/v1/trial`): x402 endpoint liveness/schema verifier, domain/TLS/RDAP phishing intel, EU-VAT/KYB check, Base wallet anti-Sybil score, ERC-20 honeypot auditor, PDF/Web-to-Markdown, Base DeFi yield radar, NFT alpha/valuation, smart-money consensus & Limitless prediction edges. ([OpenAPI](https://x402.baseguard402.xyz/openapi.json) | [x402 discovery](https://x402.baseguard402.xyz/.well-known/x402) | [Remote MCP](https://x402.baseguard402.xyz/mcp) | [GitHub MCP](https://github.com/mirkoleesch-ai/baseguard402-mcp))
+
 ### Production Success Metrics
 
 **Key Performance Indicators:**
