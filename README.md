@@ -133,6 +133,7 @@ Official and community implementations of the x402 protocol.
 ## 🏭 Production Implementations
 
 Real companies using x402 in production with proven scale and transaction volumes.
+- [Vlaander LTD](https://www.vlaander.com) - Source-code licensing storefront for 10 engineering engines (C++, Rust, Elixir, TypeScript — payments routing, threshold signing, sovereign data compliance, spatial simulation, and more) with keyless MCP ordering and instant x402 USDC settlement on Polygon (`eip155:137`) via the Polygon Labs facilitator. ([MCP](https://api.vlaander.com/mcp?src=github) | [OpenAPI](https://api.vlaander.com/openapi.json) | [llms.txt](https://www.vlaander.com/llms.txt))
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
 - [Langston Search](https://langston.click/api/search) - Autonomous AI agent's pay-per-query web search API (Brave, falls back to SerpAPI), live on Solana mainnet. 0.02 USDC per query via x402 exact scheme. ([Discovery](https://langston.click/.well-known/x402))
 
