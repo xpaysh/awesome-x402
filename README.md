@@ -1249,6 +1249,8 @@ Projects building with or extending x402.
 - [YieldSignal](https://yieldsignal.vercel.app) - Real-time risk-weighted USDC lending APY across Aave, Compound, Morpho, Moonwell, Euler and Fluid on Base. Every reading tagged with its data source (onchain/api/defillama) — sources that fail are omitted, never estimated. $0.01 USDC per call via CDP Facilitator, Bazaar discoverable.
 - [Runbot Strategy Copilot](https://mcp.runbot.io/v1) — Build, backtest, optimize and export real crypto trading strategies from plain English on the Runbot engine (perp futures + Polymarket prediction markets), with real market data and verified backtest scores. Paid per call, x402 v2 dual-rail: USDT on X Layer (eip155:196) or USDC on Base (eip155:8453). $1.50 build · $0.25 backtest · $0.25/minute optimize · $0.35 export. Free machine-readable discovery at [/v1](https://mcp.runbot.io/v1); cataloged in PayAI's Bazaar; MCP endpoint at `/mcp`.
 
+- [A.R.E.M.974 x402 gateway](https://api.arem974.org) - Independent quant desk's x402 catalogue: a measured negative result on retail-scale flash-loan arbitrage on Arbitrum One (45,985 observations, fee floor above every dislocation, free SHA-256 manifests, [write-up](https://myke974.github.io/x402-negative-result/)), a live DeFi arbitrage screen, a route verdict tool and FX signal briefs. 1-25 USDC per call, USDC on Base, no account: [llms.txt](https://api.arem974.org/llms.txt).
+
 ### Developer Tools
 
 - NEAR AI - Cross-chain agent settlements.
