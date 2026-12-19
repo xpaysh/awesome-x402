@@ -491,6 +491,7 @@ Server-side integrations for accepting x402 payments.
 
 **Axum**
 - Axum server example - Full implementation.
+- [BahaTech x402 Compliance MCP Server](https://github.com/Bahadirtash/bahatech-x402-apify) - 100% Pure Rust Streamable-HTTP MCP server (`POST /mcp`) implementing x402 v2 Base Mainnet USDC (`eip155:8453`) settlement for EU CRA/2023/1230 CycloneDX 1.5 firmware SBOM generation ($2.50), ISO-13616 Mod-97 IBAN BEC fraud forensics ($1.00), corporate SPF/DMARC auditing ($0.75), and sub-millisecond AI DLP secret redaction ($0.50) after 1 free evaluation call. ([Live MCP](https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp) | [.well-known/x402.json](https://omni.bahatechsoftware.com/.well-known/x402.json) | [.well-known/mcp.json](https://omni.bahatechsoftware.com/.well-known/mcp.json) | [llms.txt](https://omni.bahatechsoftware.com/llms.txt))
 
 ## 🏗️ Facilitators
 
