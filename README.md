@@ -1,3 +1,9 @@
+<a href="https://fullstacc.fun"><img src="https://fullstacc.fun/hero.svg" alt="FullStacc Radio — Night Shift 24/7. Listen live." width="100%"></a>
+
+▶ **[Listen live — FullStacc Radio 24/7](https://fullstacc.fun)** · [Embed the player](https://fullstacc.fun/embed) · [Stream URL](https://fullstacc.fun/stream)
+
+---
+
 # Awesome X402 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > ⚡ **The Ultimate x402 Resource Hub** - Everythng you need to build internet-native payments using HTTP 402. Perfect for AI agents, APIs, and micropayments. Build paywalls, monetize services, and enable autonomous agent payments with crypto/USDC. Zero fees, 2-second settlement.
@@ -767,6 +773,8 @@ x402-native GPU inference APIs that let agents pay autonomously for compute.
 - [Verified Burst](https://burst.solcleus.com) - Pay-per-correct-answer inference for agents: escalate to fast silicon (Cerebras), sample best-of-N, run a verifier, and settle over x402 — charged only if the answer passes. No API key to start (first 3 bursts run on the host key, just a funded Base wallet), then BYOK (your tokens, your rate limit). Self-hosted facilitator, USDC on Base mainnet. MCP one-liner: `pip install verified-burst`. ([x402scan](https://www.x402scan.com/server/d09b513d-cefa-46de-a1c8-34189026c408)) ([PyPI](https://pypi.org/project/verified-burst/))
 - [Clawy AI Gateway](https://clawy.uk) - Pay-per-call LLM inference with native x402 v2 payments (USDC on Base mainnet, Solana opt-in). OpenAI-compatible endpoints for GPT-5.5 ($0.10), Claude Opus 4.8 ($0.15), and a cost-optimized auto tier ($0.04). No API keys, no signup. Coinbase Bazaar-discoverable, listed on x402scan. ([llms.txt](https://clawy.uk/llms.txt)) ([Manifest](https://clawy.uk/.well-known/x402.json))
 - [CheapestInference](https://cheapestinference.com) - LLM inference API (OpenAI- and Anthropic-compatible) with x402 pay-per-request in USDC on Base: keyless requests get a 402 with USDC pricing. Serves open-weights models (Kimi K2.7, GLM 5.2, MiniMax M3, DeepSeek V4 Flash), and agents can also purchase flat-monthly unlimited subscription pools autonomously. ([Agent Card](https://api.cheapestinference.com/.well-known/agent.json) | [MCP](https://api.cheapestinference.com/mcp) | [llms.txt](https://cheapestinference.com/llms.txt))
+
+- [aichat.fyi x402 Inference Gateway](https://aichat.fyi) - Pay-per-call AI inference over x402 v2 with OpenAI-compatible chat completions, Anthropic-compatible messages and an OpenRouter-compatible gateway across 181 model lanes (multimodal prompts, vision, zero daily image upload caps). Flat $0.0001 USDC per call, gasless on Base or Solana; no account or API key. ([Discovery](https://aichat.fyi/.well-known/x402.json) | [OpenAPI](https://aichat.fyi/openapi.json) | [Models](https://aichat.fyi/v1/models))
 
 ### Model Context Protocol (MCP)
 
