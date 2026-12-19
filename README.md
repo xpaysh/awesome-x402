@@ -915,6 +915,8 @@ Development tools and utilities for x402.
 
 ### Monitoring & Analytics
 
+- [Shelf](https://astrobean94.github.io/shelf/) - Census of the x402 agent economy: every resource in the x402 Bazaar discovery feed, normalized and rolled up to 3,887 merchant hostnames (53,339 listings, 4.96M calls in 30 days, median $0.005 per call). Searchable index with category and price filters; snapshot updated daily. ([GitHub](https://github.com/astrobean94/shelf))
+
 - Dune Analytics - On-chain metrics and visualizations.
 - [Sentinel](https://sentinel.valeocash.com) - Enterprise audit & compliance layer for x402 payments. Budget enforcement (per-call, hourly, daily), structured audit trails, real-time dashboard, and public payment explorer. SDK: [`@x402sentinel/x402`](https://npmjs.com/package/@x402sentinel/x402). Built by [Valeo](https://valeocash.com)
 
