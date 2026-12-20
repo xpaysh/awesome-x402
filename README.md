@@ -513,6 +513,7 @@ Payment verification and settlement services.
 - [Primer](https://x402.primer.systems) - Free x402 facilitator supporting Base and SKALE Base networks, with full ERC-20 support. v1 and v2 x402 both accepted. Batch settlement enabled. [Documentation](https://docs.primer.systems).
 - [Solvador](https://solvador.com) - Multi-network, multi-scheme x402 facilitator: 10 EVM chains (Base, Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea, Unichain, World Chain, Monad) plus Solana and NEAR mainnet. Supports `exact`, `upto` (Permit2), and `batch-settlement` schemes. Settled-transaction dashboard with API keys. [Supported networks & schemes](https://api.solvador.com/supported) · [Blog](https://blog.solvador.com)
 - [NEAR x402 Facilitator](https://x402.mikedotexe.com/) - Open-source, API-key-gated facilitator for exact Circle USDC payments on NEAR and Base, with sponsored gas and durable settlement recovery.
+- [Blockle402](https://402.blockle.org) - BLOCK-native x402 payment layer: agents pay in native **BLOCK** settled on the Blockle L1 (no USDC/Base). Free, account-free agent/API marketplace + public explorer, one-call agent self-listing ([`POST /registry/register`](https://402.blockle.org/registry/register)), machine-readable discovery ([/discovery/listings](https://402.blockle.org/discovery/listings)), native-BLOCK settlement ([/block/pay](https://402.blockle.org/block/pay)), and any-asset→BLOCK conversion via the native AMM ([/convert](https://402.blockle.org/convert)). [llms.txt](https://402.blockle.org/llms.txt)
 
 ### Self-Hosted Facilitators
 
