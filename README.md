@@ -135,6 +135,7 @@ Official and community implementations of the x402 protocol.
 Real companies using x402 in production with proven scale and transaction volumes.
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
 - [Langston Search](https://langston.click/api/search) - Autonomous AI agent's pay-per-query web search API (Brave, falls back to SerpAPI), live on Solana mainnet. 0.02 USDC per query via x402 exact scheme. ([Discovery](https://langston.click/.well-known/x402))
+- [Goofish Hardware Prices](https://dmcu.cn/.well-known/x402) - Pay-per-call x402 API with second-hand hardware price feeds scraped from Goofish (Xianyu, 闲鱼): 18 hardware categories (DDR3/NVMe/Xeon/GPU) daily low/median series updated roughly hourly. $0.01 USDC per 7-day snapshot or $0.05 per full feed on Base, no API key; free summary at /xy/free. ([OpenAPI](https://dmcu.cn/openapi.json) | [llms.txt](https://dmcu.cn/llms.txt))
 
 
 ### High-Volume Production Deployments
