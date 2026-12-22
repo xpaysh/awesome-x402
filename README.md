@@ -133,6 +133,7 @@ Official and community implementations of the x402 protocol.
 ## 🏭 Production Implementations
 
 Real companies using x402 in production with proven scale and transaction volumes.
+- [Clayton Cybersecurity x402 Security & Notary API](https://claytoncyber.com/.well-known/x402.json) - Live x402 v2 Base Mainnet USDC endpoints ($0.01-$199, zero signup, Bazaar-discoverable via PayAI facilitator): rate-limit-free passive OSINT/DNS `fast-lane` ($0.01), pre-action URL/domain/MCP `safety-oracle` ($0.05), tamper-proof RFC 6962 `notarize-proof` ($0.10 with public `/api/agent/notary/<id>` verification), and privacy/security triage. ([MCP](https://claytoncyber.com/mcp)) ([A2A](https://claytoncyber.com/.well-known/agent-card.json))
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
 - [Langston Search](https://langston.click/api/search) - Autonomous AI agent's pay-per-query web search API (Brave, falls back to SerpAPI), live on Solana mainnet. 0.02 USDC per query via x402 exact scheme. ([Discovery](https://langston.click/.well-known/x402))
 
