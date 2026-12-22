@@ -513,7 +513,8 @@ Payment verification and settlement services.
 - [Primer](https://x402.primer.systems) - Free x402 facilitator supporting Base and SKALE Base networks, with full ERC-20 support. v1 and v2 x402 both accepted. Batch settlement enabled. [Documentation](https://docs.primer.systems).
 - [Solvador](https://solvador.com) - Multi-network, multi-scheme x402 facilitator: 10 EVM chains (Base, Arbitrum, Optimism, Polygon, Avalanche, Celo, Linea, Unichain, World Chain, Monad) plus Solana and NEAR mainnet. Supports `exact`, `upto` (Permit2), and `batch-settlement` schemes. Settled-transaction dashboard with API keys. [Supported networks & schemes](https://api.solvador.com/supported) · [Blog](https://blog.solvador.com)
 - [NEAR x402 Facilitator](https://x402.mikedotexe.com/) - Open-source, API-key-gated facilitator for exact Circle USDC payments on NEAR and Base, with sponsored gas and durable settlement recovery.
-
+- [x402 Escrow Broker](https://x402-escrow-broker.rakhmadaa.workers.dev/.well-known/x402.json) - Non-custodial HTTP 402 v2 escrow & settlement broker on Base Mainnet (eip155:8453) with EIP-712 signed vouchers, 1% broker fee (100 bps), and verified ERC-8004 identity (#1240265).
+- 
 ### Self-Hosted Facilitators
 
 - x402-rs Facilitator - Production-grade Rust facilitator.
