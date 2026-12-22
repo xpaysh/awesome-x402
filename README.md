@@ -727,6 +727,12 @@ Enable AI agents to make autonomous payments.
 
 ### Agent Verification & Security
 
+- [Certi4](https://certi4.xyz/docs#x402-solvency) - 1-call multi-chain EVM Proof-of-Solvency (`POST /api/x402/prove-solvency`, $0.05 USDC) and
+hash-only EAS attestations (`POST /api/x402/attest`, $0.02 USDC) on Base mainnet (`eip155:8453`, CDP facilitator, Bazaar-indexed, no API key).
+Supports privacy-preserving threshold proofs (`>= $X USD` or `>= Y USDC/ETH` against a pinned `2026-12-v1` verified-liquid allowlist without
+revealing exact balances) and itemized SHA-256 spot snapshots across Base, Ethereum, Arbitrum, Optimism, and Polygon (up to 5 wallets),
+committed on Base EAS; point-in-time spot balance observations only, not a financial audit. ([Manifest](https://certi4.xyz/api/x402/info) |
+[Live Receipt](https://certi4.xyz/v/iCBdYTBd) | [MCP](https://mcp.certi4.xyz) | [llms.txt](https://certi4.xyz/llms.txt))
 - [Faro](https://farofinance.app) - Advisory verify-before-pay: check resource URLs and `payTo` addresses before the first x402 retry. Structured allow/warn/block verdicts via REST + MCP — fills the gap between facilitator settlement safety and counterparty legitimacy.
 - [sipi.bot](https://sipi.bot) - Pre-spend firewall for autonomous AI agents. One call before a payment returns APPROVED, BLOCKED, or FLAGGED, enforcing per-transaction caps, daily totals, velocity limits (runaway-loop protection), merchant allow/block, category rules, and time windows, plus a human-in-the-loop approval queue and a tamper-evident audit log. Rail-agnostic — governs x402, AP2, and AgentKit payments. MCP + HTTP + CLI, open-source core (MIT), free to self-host. ([GitHub](https://github.com/kindrat86/sipi-bot))
 - [agentmail](https://sanctionsai.dev) - OFAC sanctions screening, transaction risk scoring, and Know-Your-Agent verification before an agent pays. Screens a counterparty wallet, name, or country against the OFAC SDN list (782 crypto wallets, 19,086 SDN entries, 16 embargoed jurisdictions) and returns an allow/review/decline decision. Compatible with x402, AP2, and AgentKit. Free tier, no API key. MCP + HTTP + CLI, MIT. ([GitHub](https://github.com/kindrat86/agentmail)) ([Agent Card](https://sanctionsai.dev/.well-known/agent-card.json))
