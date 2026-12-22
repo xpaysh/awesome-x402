@@ -2,6 +2,8 @@
 
 > ⚡ **The Ultimate x402 Resource Hub** - Everythng you need to build internet-native payments using HTTP 402. Perfect for AI agents, APIs, and micropayments. Build paywalls, monetize services, and enable autonomous agent payments with crypto/USDC. Zero fees, 2-second settlement.
 
+
+- [HYDRA V1.2 - BSC Token Due Diligence](https://bot-v13-7-elite.usercode3dr.workers.dev/hydra/catalog) - 9 bot heads for BSC: token DD, sniper feed, whales, audit, compare, bulk DD. x402-v2 payments in USDT BEP20.
 [![GitHub stars](https://img.shields.io/github/stars/xpaysh/awesome-x402?style=social)](https://github.com/xpaysh/awesome-x402)
 
 ## Contents
