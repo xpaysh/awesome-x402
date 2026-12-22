@@ -98,6 +98,7 @@ Official and community implementations of the x402 protocol.
 
 ### TypeScript/JavaScript
 
+- [HYDRA V1.2 - BSC Token Due Diligence](https://bot-v13-7-elite.usercode3dr.workers.dev/hydra/catalog) - 9 bot heads for BSC: token DD, sniper feed, whales, audit, compare, bulk DD. x402-v2 payments in USDT BEP20.
 - [x402-typescript](https://github.com/coinbase/x402/tree/main/typescript) ⭐ **Official** - Complete TypeScript implementation.
   - Core protocol types and utilities
   - Payment verification and settlement logic
