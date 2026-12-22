@@ -1213,6 +1213,7 @@ Projects building with or extending x402.
 
 
 - [Viridis Agent Fleet](https://mcp.viridisconservation.com/agents) - Five deterministic carbon and compliance tools payable per call with x402 USDC on Base, covering quantity takeoff, GHG inventory, CSRD/IFRS S2 disclosure, clean-energy tax credits, and regulatory scanning. Includes a [free dry-run quickstart](https://mcp.viridisconservation.com/quickstart) and [open-source five-route demo client](https://github.com/jdhart81/viridis-agent-fleet/blob/main/scripts/x402_demo_client.py).
+- [NorthWest Wa x402 Tools](https://api.northwestwa.com/llms.txt) - Pay-per-call x402 v2 endpoints on Base for AI agents: x402 pre-flight and Bazaar readiness, AI-readiness, page fingerprint, feed snapshot, link map, uptime oracle, agent-commerce audit, MCP server audit, sitemap SEO audit, domain email-auth fix pack, Canadian counterparty dossier and a Japan travel directory. 0.0050-0.2500 USDC per call, free sample for each tool. ([OpenAPI](https://api.northwestwa.com/openapi.json) | [Discovery](https://api.northwestwa.com/.well-known/x402) | [MCP](https://api.northwestwa.com/mcp))
 
 ### Data & Social APIs
 - [IPIntel.ai](https://ipintel.ai/x402-api) - Machine-payable IP threat intelligence lookup via x402 on Base. Pay $0.001 USDC per IP lookup, no account or API key required. Returns JSON risk scoring, ASN/ISP context, hosting/proxy/Tor indicators, bot signals, and infrastructure metadata. Endpoint: `https://api.ipintel.ai/x402/?ip={ip}`. OpenAPI: `https://api.ipintel.ai/openapi.json`.
