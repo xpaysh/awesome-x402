@@ -475,6 +475,8 @@ Server-side integrations for accepting x402 payments.
 - Browser wallet example - React + Hono full-stack.
 - [Azeth Provider](https://github.com/azeth-protocol/provider) - Hono middleware for gating endpoints behind x402 payments with payment-agreement support for recurring agent-to-agent billing. ([npm](https://www.npmjs.com/package/@azeth/provider))
 
+- **[arb-x402-devkit](https://github.com/dottibo/arb-x402-devkit)** - Zero-dependency Arbitrum One Native USDC (`eip155:42161`) x402 v2 middleware and live Cloudflare Workers API ([Live Demo](https://arb-x402-devkit.arb-x402-devkit.workers.dev), [`/.well-known/x402`](https://arb-x402-devkit.arb-x402-devkit.workers.dev/.well-known/x402)): Arbitrum address/contract/EIP-1967 proxy inspector ($0.05) and SSRF-safe web extractor ($0.02), with 0%-fee direct on-chain ERC-20 receipt verification + Cloudflare KV replay protection.
+
 ### Python
 
 **FastAPI**
