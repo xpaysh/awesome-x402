@@ -1055,6 +1055,10 @@ Connect with the x402 community.
 
 ## 🌟 Ecosystem Projects
 
+- [Agent Red-Team Gate](https://agent-redteam-gate.quynguyenbac.workers.dev/) - Defensive static security scanner (50 rules) for MCP servers & AI agent codebases. Free sample scan + MIT CLI/GitHub Action; full hosted report 2 USDC on Base via x402. ([GitHub](https://github.com/quickbuild-agent/agent-redteam-gate))
+
+- [PDF Gate](https://pdf-gate.quynguyenbac.workers.dev/) - Serverless invoice, receipt, and quote PDF generation API on Cloudflare Workers (`pdf-lib`). Free watermarked preview; clean PDF 0.05 USDC on Base via x402 (`POST /api/render/paid`), no API key.
+
 - [Registry & Sanctions Data](https://data.japanagent.dev) - KYB & compliance primitives for agents: GLEIF company resolution, OFAC/EU/UN sanctions screening with ownership-chain traversal (catches sanctioned parents behind clean subsidiaries), OSV vulnerability checks and FDA recalls. HTTP + paid MCP server, pay-per-call USDC on Base. No API keys.
 
 - [RobinX](https://robinx.io) — Deployer-reputation and insider-flow intelligence for Robinhood Chain (chain 4663) memecoins, computed from complete on-chain history since genesis. Paid x402 endpoints on Base USDC (no API key): `GET /verdict/{token}` ($0.02) composite buy-risk verdict, `GET /deployer/{address}` ($0.01) reputation rap sheet, `GET /feed/new` ($0.01) pollable scored launch feed. Public methodology + live out-of-sample calibration; MCP server for agent integration. ([Methodology](https://robinx.io/methodology)) | ([Discovery](https://api.robinx.io/.well-known/x402)) | ([MCP](https://www.npmjs.com/package/robinx-mcp))
