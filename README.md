@@ -1249,6 +1249,8 @@ Projects building with or extending x402.
 - [YieldSignal](https://yieldsignal.vercel.app) - Real-time risk-weighted USDC lending APY across Aave, Compound, Morpho, Moonwell, Euler and Fluid on Base. Every reading tagged with its data source (onchain/api/defillama) — sources that fail are omitted, never estimated. $0.01 USDC per call via CDP Facilitator, Bazaar discoverable.
 - [Runbot Strategy Copilot](https://mcp.runbot.io/v1) — Build, backtest, optimize and export real crypto trading strategies from plain English on the Runbot engine (perp futures + Polymarket prediction markets), with real market data and verified backtest scores. Paid per call, x402 v2 dual-rail: USDT on X Layer (eip155:196) or USDC on Base (eip155:8453). $1.50 build · $0.25 backtest · $0.25/minute optimize · $0.35 export. Free machine-readable discovery at [/v1](https://mcp.runbot.io/v1); cataloged in PayAI's Bazaar; MCP endpoint at `/mcp`.
 
+- [GroundMemo](https://groundmemo-muse.lovekry19950411.workers.dev) - 29 pay-per-call pre-transaction checks for AI agents on Base, including prediction-market odds, liquidity, gas, token price, and x402 seller checks, priced at US$0.002-0.05 in USDC via x402, with free previews and no API key. OpenAPI and a remote MCP server are available. ([GitHub](https://github.com/lovekry19950411-wu/groundmemo)) ([Pages](https://lovekry19950411-wu.github.io/groundmemo/)) ([Discovery](https://groundmemo-muse.lovekry19950411.workers.dev/.well-known/x402))
+
 ### Developer Tools
 
 - NEAR AI - Cross-chain agent settlements.
