@@ -474,6 +474,7 @@ Server-side integrations for accepting x402 payments.
 **Hono**
 - Browser wallet example - React + Hono full-stack.
 - [Azeth Provider](https://github.com/azeth-protocol/provider) - Hono middleware for gating endpoints behind x402 payments with payment-agreement support for recurring agent-to-agent billing. ([npm](https://www.npmjs.com/package/@azeth/provider))
+- [x402-sell](https://clawhub.ai/magery-ai/skills/x402-sell) - Agent skill: add an x402 USDC paywall to an existing HTTP API or local command — one-command Express server + MCP tool, 402 challenges, verification and settlement handled. Base and Solana, mainnet + testnet. ([GitHub](https://github.com/magery-ai/x402-buy-and-sell-skills))
 
 ### Python
 
