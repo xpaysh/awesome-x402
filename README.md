@@ -696,6 +696,7 @@ Real-world use cases and implementation patterns. The x402 protocol has seen **1
 - Dynamic Pricing Strategy - SIWE authentication with conditional pricing.
 
 ## 🤖 AI Agent Integration
+- [Signal Intelligence 10-in-1 API Hub](https://signal-api-hub.vercel.app) — 10 zero-browser x402 v2 pay-per-call endpoints on Base ($0.005–$0.05 USDC, Verify -> Fetch -> Settle guarantee, no API keys): Solana/EVM token risk & RugCheck, Hyperliquid perp funding APR, Polymarket live odds, US SEC EDGAR filings & XBRL financials, EU/UK/US public tenders, CISA KEV CVEs, JSON-LD/SSL audits, remote AI jobs, plus composite Due Diligence and Macro Alpha briefs. Remote MCP at `https://signal-api-hub.vercel.app/api/mcp`. ([llms.txt](https://signal-api-hub.vercel.app/llms.txt)) ([x402scan](https://www.x402scan.com/server/62562078-cc12-4ad8-8b95-418940259ea8)) ([GitHub](https://github.com/bunyaminoztoprak74-max/signal-api-hub-mcp))
 - [σ-gate Coherence Scorer](https://sigmagate.ambitiousdesert-2c4075a0.northeurope.azurecontainerapps.io) — x402-payable endpoint that scores LLM output for coherence/hallucination. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC; non-custodial (pays straight to a Solana wallet).
 - [σ-gate Coherence Scorer](https://swagletz-sigmagate.hf.space) — x402-payable LLM-output coherence/hallucination score. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC. Deterministic, ~85µs.
 
