@@ -949,6 +949,7 @@ Tools and resources for testing x402 implementations
 - [Base Sepolia Testnet](https://docs.base.org/docs/network-information) - Primary testnet.
 - [Base Sepolia USDC Faucet](https://faucet.circle.com/) - Get test USDC.
 - [Base Sepolia Bridge](https://bridge.base.org/) - Bridge test ETH.
+- [LARPER 67](https://github.com/Yousofalali/larper-67) - Experimental, open-source (MIT) x402 v2 + ERC-8004 settlement testbed on Base Sepolia: paid `GET /v1/ping` ($0.001 test USDC), deterministic per-agent spend policies and a public receipts ledger. Testnet only; no real funds and not production-ready.
 
 
 ## 📚 Tutorials & Learning Resources
