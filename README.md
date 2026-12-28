@@ -1225,6 +1225,8 @@ Projects building with or extending x402.
 - [Ren API](https://ren-api-production.up.railway.app) - Seed-oil-free restaurant intelligence for AI agents with restaurant lookup and dish-swap endpoints. Data sourced from live restaurant calls; $0.01 USDC per call on Base. ([Discovery](https://ren-api-production.up.railway.app/.well-known/x402.json) | [llms.txt](https://ren-api-production.up.railway.app/llms.txt))
 - [RepoPulse](https://repo-pulse.dvd90.workers.dev) - Deterministic 0–100 health score for any public GitHub repository, with a nine-signal breakdown (commit recency, release cadence, issue hygiene, PR flow, bus factor, CI, tests, docs, dependency freshness), A–F grade and flags. $0.01 USDC on Base, no account or key. Bazaar-discoverable and MCP-ready. ([GitHub](https://github.com/dvd90/repo-pulse))
 
+- [CiteCheck x402](https://vps.chuktaiwai.com/citecheck/) - Deterministic academic DOI and citation hallucination verification API via Crossref and OpenAlex. $0.05 USDC per call (up to 25 citations) or $9.00 USDC per 100-citation batch on Base Mainnet, no account or API key. ([Discovery](https://vps.chuktaiwai.com/.well-known/x402.json) | [llms.txt](https://vps.chuktaiwai.com/llms.txt) | [GitHub Action](https://github.com/chuktaiwai/citecheck-action))
+
 ### Charity & Social Impact
 
 - [x402 Charity](https://allscale-io.github.io/x402charity/) - Open-source middleware for automatic micro-donations via x402. Embed charitable giving into any payment flow — trades, API calls, subscriptions. $0.0001 USDC per event on Base. CLI + web widget. Built by [AllScale Lab](https://allscale.io). ([GitHub](https://github.com/allscale-io/x402charity))
