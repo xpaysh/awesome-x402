@@ -696,6 +696,7 @@ Real-world use cases and implementation patterns. The x402 protocol has seen **1
 - Dynamic Pricing Strategy - SIWE authentication with conditional pricing.
 
 ## 🤖 AI Agent Integration
+- [Suprsonic](https://suprsonic.ai/pay-per-call) - 31 live pay-per-call AI agent APIs ($0.01 to $0.18/call over x402 Base USDC with settle-after-delivery and Stripe MPP Tempo USDC.e): YouTube/TikTok/Reels video downloads, transcripts, ad creative breakdown, anti-bot web scrape to Markdown, Google SERP & Maps, screenshots, site tech stack intel, deep research, email verification, TTS, and code execution. Keyless Streamable HTTP MCP at `https://suprsonic.ai/api/pay/mcp` ([OpenAPI](https://suprsonic.ai/openapi.json), [Discovery](https://suprsonic.ai/.well-known/x402), [Multi-Capability Workflows](https://github.com/founden-bot/suprsonic-mcp-cookbook/tree/main/x402-mpp-workflows)).
 - [σ-gate Coherence Scorer](https://sigmagate.ambitiousdesert-2c4075a0.northeurope.azurecontainerapps.io) — x402-payable endpoint that scores LLM output for coherence/hallucination. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC; non-custodial (pays straight to a Solana wallet).
 - [σ-gate Coherence Scorer](https://swagletz-sigmagate.hf.space) — x402-payable LLM-output coherence/hallucination score. `GET /check?text=...` → HTTP 402 → pay 0.001 USDC on Solana → re-call with `&tx=<sig>`. No account, no KYC. Deterministic, ~85µs.
 
