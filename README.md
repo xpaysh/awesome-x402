@@ -1319,6 +1319,8 @@ Comprehensive guides for migrating from traditional payment systems to x402.
 Security resources and best practices for x402 implementations.
 - [x402 Agent Safety Store](https://x402.dailyelo.com) - Deterministic pre-transaction safety tools + a live malicious-address feed (address-poisoning blocklist) for AI agents on Base. Signature decode, poisoning check, approval audit, recipient preflight. USDC via x402. [MCP](https://x402-safety-mcp.dgdb.workers.dev/mcp).
 
+- [Tribunl](https://thetribunl.com) - Independent TEE-attested evaluator for AI agent work that returns a signed complete or reject verdict. Keyless, $2/$25 per check ([A2A card](https://a2a.thetribunl.com/.well-known/agent-card.json), [MCP](https://a2a.thetribunl.com/mcp)).
+
 ### Smart Contract Audits
 
 - [Bug Bounty Intelligence](https://wazir-x402.duckdns.org) - AI-powered smart contract security scanner for AI agents. Trained on 27,681 real accepted findings from Sherlock and Code4rena audit competitions. Submit a public GitHub repo and receive a ranked vulnerability report within 24h. $5 USDC on Base via x402 autopay. Free tool: `list_vulnerability_patterns` returns acceptance rates per vulnerability pattern. ([MCP](https://github.com/holistis/bug-bounty-intelligence-mcp) | [OpenAPI](https://wazir-x402.duckdns.org/openapi.json) | [llms.txt](https://wazir-x402.duckdns.org/llms.txt) | [/.well-known/x402](https://wazir-x402.duckdns.org/.well-known/x402))
