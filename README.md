@@ -946,7 +946,7 @@ Tools and resources for testing x402 implementations
 
 ### Testnets
 
-- [Base Sepolia Testnet](https://docs.base.org/docs/network-information) - Primary testnet.
+- [Base Sepolia Testnet](https://docs.base.org/get-started/connect-to-base) - Network details, including the RPC endpoint and chain ID.
 - [Base Sepolia USDC Faucet](https://faucet.circle.com/) - Get test USDC.
 - [Base Sepolia Bridge](https://bridge.base.org/) - Bridge test ETH.
 
@@ -961,6 +961,7 @@ Guides and tutorials for learning x402.
 - Understanding Payment Flows - Visual explanation.
 - Building a Paid Weather API - Step-by-step tutorial.
 - Client Setup Guide - Making payments.
+- [Pay for APIs with x402 from an AI agent](https://www.base.org/guides/pay-for-apis-with-x402) - Explains the payment flow and how to set spending limits for an agent paying in USDC on Base.
 
 ### Intermediate Tutorials
 
@@ -973,12 +974,6 @@ Guides and tutorials for learning x402.
 ## 🎥 Videos & Talks
 
 Video content about x402.
-
-### Official Videos
-
-- [Introducing x402 - Coinbase](https://www.youtube.com/watch?v=x402) - Protocol announcement.
-- [x402 Deep Dive](https://www.youtube.com/watch?v=x402-deep) - Technical explanation.
-- [Building with x402](https://www.youtube.com/watch?v=x402-build) - Developer walkthrough.
 
 ### Conference Talks
 
