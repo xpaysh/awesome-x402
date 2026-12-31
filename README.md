@@ -60,6 +60,7 @@ Core resources from the x402 protocol maintainers.
 - [x402 Foundation](https://x402.org) - Protocol foundation website with overview and documentation.
 - [x402 Whitepaper](https://x402.org/x402-whitepaper.pdf) - Technical deep dive into protocol architecture.
 - [Coinbase Developer Platform Docs](https://docs.cdp.coinbase.com/x402) - Complete implementation guide and API reference.
+- [Base for Agents](https://www.base.org/agents) - Agentic payments, x402, and onchain infrastructure on [Base](https://www.base.org).
 - [Protocol Specifications](https://github.com/coinbase/x402/tree/main/specs) - Detailed technical specifications.
   - [Payment Schemes](https://github.com/coinbase/x402/tree/main/specs/schemes) - Different payment flow types.
   - [EVM Implementation](https://github.com/coinbase/x402/blob/main/specs/schemes/exact/scheme_exact_evm.md) - Ethereum Virtual Machine specifics.
@@ -961,7 +962,7 @@ Guides and tutorials for learning x402.
 - Understanding Payment Flows - Visual explanation.
 - Building a Paid Weather API - Step-by-step tutorial.
 - Client Setup Guide - Making payments.
-- [Pay for APIs with x402 from an AI agent](https://www.base.org/guides/pay-for-apis-with-x402) - Explains the payment flow and how to set spending limits for an agent paying in USDC on Base.
+- [Pay for APIs with x402 from an agent](https://www.base.org/guides/pay-for-apis-with-x402) - Explains the payment flow and how to set spending limits for an agent paying in USDC on Base.
 
 ### Intermediate Tutorials
 
