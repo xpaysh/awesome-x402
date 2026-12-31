@@ -1216,6 +1216,7 @@ Projects building with or extending x402.
 
 ### Data & Social APIs
 - [IPIntel.ai](https://ipintel.ai/x402-api) - Machine-payable IP threat intelligence lookup via x402 on Base. Pay $0.001 USDC per IP lookup, no account or API key required. Returns JSON risk scoring, ASN/ISP context, hosting/proxy/Tor indicators, bot signals, and infrastructure metadata. Endpoint: `https://api.ipintel.ai/x402/?ip={ip}`. OpenAPI: `https://api.ipintel.ai/openapi.json`.
+- **[GovFiling x402](https://github.com/jimmyhype/govfiling-mcp-client)** - Public-domain SEC EDGAR filings & XBRL facts, USAspending awards, Federal Register rules, openFDA 510(k)/recalls, EU TED tenders, and OFAC SDN screening ($0.03 USDC via x402 v2/v1 on Base, Polygon, or Solana; Remote MCP). [Live Service](https://govfiling-x402.hype-support.workers.dev) | [npm](https://www.npmjs.com/package/govfiling-mcp-client)
 
 - [Jeeves-DeepSeek](https://jeeves.originaltorrent.com) — Pay-per-call DeepSeek chat completions API via x402 micropayments on Base mainnet. No signup or API keys required. OpenAI-compatible endpoint at /v1/chat/completions. $0.01 USDC per request on Base.
 - [Forge Cascade](https://forgecascade.org/) - Experimental institutional memory and knowledge graph platform exposing x402 discovery metadata, payment OpenAPI docs, MCP, and A2A surfaces for Base USDC agent-commerce workflows. ([x402 discovery](https://forgecascade.org/.well-known/x402) | [Payment OpenAPI](https://forgecascade.org/openapi.payments.json) | [Agent card](https://forgecascade.org/.well-known/agent-card.json))
