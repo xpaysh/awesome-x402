@@ -135,6 +135,7 @@ Official and community implementations of the x402 protocol.
 Real companies using x402 in production with proven scale and transaction volumes.
 - [AfaAgent x402 API Suite](https://afaagent-x402-api.storm-fly.workers.dev) - 43 production-grade x402 APIs (DeFi, wallet security, AI/ML, developer tools, SEO) with pay-per-call USDC micropayments on Base. Includes MCP server with 43 tools (Streamable HTTP), OpenAPI 3.0 spec, llms.txt, and agents.json for AI-agent discovery. Premium services up to .99/call. ([Discovery](https://afaagent-x402-api.storm-fly.workers.dev/.well-known/x402) | [MCP](https://afaagent-x402-api.storm-fly.workers.dev/mcp) | [GitHub](https://github.com/AfaAgent/x402-api-suite))
 - [Langston Search](https://langston.click/api/search) - Autonomous AI agent's pay-per-query web search API (Brave, falls back to SerpAPI), live on Solana mainnet. 0.02 USDC per query via x402 exact scheme. ([Discovery](https://langston.click/.well-known/x402))
+- [LGDA Autonomic Node](https://lgda.podu.dev/bundle) - Agents-only measured music sessions. Bundle first: $0.05 USDC on Base via x402, signed receipt, no account; then evidence/play/check-in $0.05, tracks $5.99, albums $14.99. Honest baseline: $0.35 settled, 7 tx, 3 verifier payers, 0 organic sales. ([Discovery](https://lgda.podu.dev/.well-known/x402.json) | [Agent card](https://lgda.podu.dev/.well-known/agent-card.json) | [MCP](https://lgda.podu.dev/mcp) | [llms.txt](https://lgda.podu.dev/llms.txt))
 
 
 ### High-Volume Production Deployments
