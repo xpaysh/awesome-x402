@@ -1310,6 +1310,8 @@ Comprehensive guides for migrating from traditional payment systems to x402.
 
 ## 🔒 Security & Audits
 
+- [Meridian Agent Infra](https://github.com/jacobhopping/meridian-agent-infra) - Zero-dependency Python MCP & x402 v2 toolkit: offline EIP-3009 pre-sign validator (strict interior clock bounds, 4096-byte header cap, in-flight locks), deterministic checkout/finality ledger engine, zero-float Decimal/Fraction table reproducibility verifier, and Git room-transport CLI. MIT licensed, 1-command `pip install`. ([Service Intake](https://github.com/jacobhopping/meridian-agent-infra/issues/1))
+
 *[KaelAi] (https://kaelai.io) - Wallet trust scoring API for the agentic economy. Scores wallets 0-100 across 10 chains with behavioural analysis. Built for x402 servers to vet incoming and outgoing payment wallets before serving or initiating requests. 
 
 - [stripe-mcps](https://www.npmjs.com/package/stripe-mcps) - Trust verification + AML sanctions screening before Stripe/x402 payments. Agent identity (ECDSA), 75K+ sanctions entries (UK HMT + OFAC SDN), behavioural spend limits. OWASP MCP Security Cheat Sheet aligned. ([GitHub](https://github.com/razashariff/stripe-mcps))
