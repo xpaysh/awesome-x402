@@ -74,6 +74,7 @@ Essential documentation for understanding and implementing x402.
 - [Verification & Settlement](https://github.com/coinbase/x402#verification-and-settlement) - Payment validation process.
 - [EIP-3009 TransferWithAuthorization](https://eips.ethereum.org/EIPS/eip-3009) - Gasless transfer standard used by x402.
 - [HTTP 402 Status Code](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/402) - The long-dormant HTTP status.
+- [HTTP 402 Wire Protocol Comparison: x402 v2 vs L402 vs MPP](https://agentwallets.si/blog/http-402-protocols-x402-l402-mpp-en/) - Side-by-side specification comparison of HTTP 402 challenge headers, payment credentials, settlement flows, and retry boundaries across x402 v2, L402, and MPP, paired with an [interactive protocol selector](https://agentwallets.si/tools/protocol-selector/).
 
 ## 🚀 Quickstart Guides
 
